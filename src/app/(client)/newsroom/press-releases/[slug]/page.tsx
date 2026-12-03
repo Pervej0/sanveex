@@ -125,11 +125,13 @@ export default async function PressReleasePage({
               About Sanveex Global Health
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-slate-600">
-              {company.legalName} is a pharmaceutical marketing and distribution
-              company in Bangladesh dedicated to delivering quality-assured,
-              WHO-GMP manufactured medicines in strategic partnership with Amulet
-              Pharmaceuticals Ltd. Our portfolio spans Respiratory, Allergy,
-              Bone and Nutritional Health across all 64 districts.
+              {company.legalName} is a partnership-driven pharmaceutical
+              marketing and distribution company in Bangladesh delivering
+              quality-assured medicines with {company.manufacturer.name} and
+              advancing biological and critical-care access through our{" "}
+              {company.partners.biologics.name} collaboration. Our focus spans
+              Respiratory &amp; Allergy, Anti-infective, Bone Health, Specialty
+              Medicines, Biological Products and Critical Care.
             </p>
 
             <div className="mt-6 border-t border-slate-200/80 pt-5 text-xs text-slate-500">

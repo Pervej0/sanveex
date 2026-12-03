@@ -2,199 +2,208 @@ import prisma from "../src/lib/prisma";
 
 export const relevantArticles = [
   {
-    slug: "nationwide-cold-chain-expansion",
-    title: "Sanveex Expands Temperature-Controlled Distribution Network Across All 64 Districts in Bangladesh",
-    category: "Supply Chain",
+    slug: "rephco-pharmaceuticals-commercial-partnership",
+    title:
+      "Sanveex Global Health Strengthens Commercial Portfolio with Rephco Pharmaceuticals Ltd.",
+    category: "Strategic Partnership",
     type: "PRESS RELEASE",
     readTime: "4 min read",
-    authorName: "Operations & Supply Directorate",
-    authorRole: "Logistics Division",
+    authorName: "Corporate Communications",
+    authorRole: "Sanveex Global Health",
     isFeatured: true,
     isActive: true,
-    publishedAt: new Date("2026-03-12T09:00:00Z"),
-    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=1200",
-    excerpt: "Sanveex Global Health has announced the nationwide operational expansion of its GDP-compliant cold-chain and temperature-controlled pharmaceutical distribution network across all 64 administrative districts of Bangladesh.",
+    publishedAt: new Date("2026-03-18T09:00:00Z"),
+    image:
+      "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&q=80&w=1200",
+    excerpt:
+      "Sanveex Global Health markets and distributes a focused, quality-assured portfolio with Rephco Pharmaceuticals Ltd. spanning Respiratory & Allergy, Anti-infective and Bone Health across Bangladesh.",
     content: `
-      <h2>Nationwide Access to Quality-Assured Medicines</h2>
-      <p>Sanveex Global Health has officially completed the phased expansion of its nationwide pharmaceutical supply chain, establishing direct, temperature-monitored distribution channels reaching licensed retail pharmacies, clinics, and hospital pharmacies across all 64 administrative districts of Bangladesh.</p>
-      
-      <p>Maintaining formulation integrity during transit is paramount, particularly in Bangladesh's tropical climate where ambient heat and humidity can compromise product stability. Through our centralized warehousing hub in Dhaka and regional transit distribution points in Chittagong, Rajshahi, Sylhet, Khulna, Barisal, Rangpur, and Mymensingh, every batch is monitored under strict Good Distribution Practice (GDP) guidelines.</p>
+      <h2>A Partnership-Driven Commercial Foundation</h2>
+      <p>Sanveex Global Health continues to expand access to quality-assured pharmaceutical products across Bangladesh through its commercial marketing and distribution partnership with <strong>Rephco Pharmaceuticals Ltd.</strong></p>
 
-      <h2>Real-Time Temperature Monitoring & Cold-Chain Integrity</h2>
-      <p>Key features of the upgraded Sanveex distribution infrastructure include:</p>
+      <p>Anchored in our founding principles — quality-driven selection, strong partnerships and sustainable development — the current commercial portfolio addresses high-priority everyday clinical needs:</p>
       <ul>
-        <li><strong>Continuous Thermal Logging:</strong> Calibrated electronic data loggers embedded within bulk transit cartons recording temperature parameters from dispatch to receipt.</li>
-        <li><strong>Climate-Controlled Fleet:</strong> Dedicated delivery vehicles equipped with secondary insulated compartments ensuring consistent ambient temperatures below 25°C.</li>
-        <li><strong>Express Pharmacy Replenishment:</strong> Guaranteed replenishment cycles for critical respiratory and bone health therapies to eliminate stock-outs in district and upazila health centres.</li>
+        <li><strong>Respiratory &amp; Allergy:</strong> <em>Mont-R</em> (Montelukast Sodium 10 mg) and <em>Xonad</em> (Fexofenadine Hydrochloride 120 mg).</li>
+        <li><strong>Anti-infective:</strong> <em>Keor DS</em> (Cefixime Trihydrate 400 mg).</li>
+        <li><strong>Bone Health:</strong> <em>Deon D3</em> (Cholecalciferol 200,000 IU) and <em>Calci D Plus</em> (Calcium 500 mg + Vitamin D3 200 IU).</li>
       </ul>
 
       <blockquote>
-        "Our mission is to ensure that a patient in a remote upazila receives the exact same uncompromised therapeutic efficacy as a patient in a major tertiary hospital in Dhaka. Expanding our controlled supply chain to all 64 districts is a major operational milestone toward that commitment."
-        <cite>— Directorate of Medical Affairs & Operations, Sanveex Global Health</cite>
+        "Patient safety remains our highest priority. Working alongside Rephco Pharmaceuticals Ltd. allows us to pair reliable manufacturing with disciplined medical promotion, regulatory documentation and accountable distribution."
+        <cite>— Commercial &amp; Medical Affairs Directorate, Sanveex Global Health</cite>
       </blockquote>
 
-      <h2>Auditable Compliance with DGDA Standards</h2>
-      <p>All distribution procedures are fully registered and audited in alignment with regulatory guidelines issued by the Directorate General of Drug Administration (DGDA). Every consignment is accompanied by batch-specific certificates of analysis and verified delivery documentation to maintain complete chain of custody.</p>
+      <h2>Quality, Compliance &amp; Nationwide Reach</h2>
+      <p>Every formulation in our portfolio is supported by structured regulatory coordination, batch documentation, traceability and ethical promotion grounded strictly in approved prescribing information.</p>
     `.trim(),
   },
   {
-    slug: "clinical-review-montelukast-montilet-10",
-    title: "Clinical Review: The Role of Montelukast (Montilet 10) in Managing Chronic Asthma and Allergic Rhinitis",
+    slug: "ichor-biologics-hemalb-collaboration-preparation",
+    title:
+      "Advancing Critical-Care Access: Ichor Biologics Collaboration for Human Albumin 20% (HEMALB)",
+    category: "Biologics & Critical Care",
+    type: "PRESS RELEASE",
+    readTime: "5 min read",
+    authorName: "Specialty & Biologics Division",
+    authorRole: "Institutional Business",
+    isFeatured: true,
+    isActive: true,
+    publishedAt: new Date("2026-03-10T10:00:00Z"),
+    image:
+      "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=1200",
+    excerpt:
+      "Sanveex Global Health is preparing institutional pathways with Ichor Biologics to bring plasma-derived Human Albumin 20% (HEMALB) to hospitals, ICU departments and critical-care specialists in Bangladesh.",
+    content: `
+      <h2>Extending Focus Beyond Conventional Pharmaceuticals</h2>
+      <p>To address critical hospital and intensive-care needs in Bangladesh, Sanveex Global Health is advancing a strategic biological collaboration with <strong>Ichor Biologics</strong> centred on <strong>HEMALB (Human Albumin 20%)</strong> — a plasma-derived biological medicine used in selected critical-care and hospital settings.</p>
+
+      <h2>Four Operational Pillars for HEMALB</h2>
+      <ul>
+        <li><strong>Product Availability:</strong> Supporting dependable institutional access to quality-assured Human Albumin 20%.</li>
+        <li><strong>Institutional Engagement:</strong> Collaborating directly with hospitals, ICU departments and relevant medical specialists.</li>
+        <li><strong>Market Development:</strong> Building clinical awareness and structured institutional distribution pathways.</li>
+        <li><strong>Supply-Chain Integrity:</strong> Upholding strict documentation, controlled storage, batch traceability and distribution standards.</li>
+      </ul>
+
+      <p><em>Work-through status: Documentation and administrative formalities for the Ichor Biologics / HEMALB collaboration are underway. Full-scale commercial activities remain subject to completion of all applicable Bangladesh regulatory requirements.</em></p>
+    `.trim(),
+  },
+  {
+    slug: "clinical-review-montelukast-mont-r",
+    title:
+      "Clinical Review: Montelukast Sodium 10 mg (Mont-R) in Asthma and Allergic Rhinitis Management",
     category: "Clinical Guidance",
     type: "CLINICAL UPDATE",
-    readTime: "6 min read",
-    authorName: "Dr. K. M. Rahman",
-    authorRole: "Senior Medical Advisor",
-    isFeatured: true,
-    isActive: true,
-    publishedAt: new Date("2026-02-28T10:30:00Z"),
-    image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=1200",
-    excerpt: "A comprehensive clinical review evaluating leukotriene receptor antagonist (LTRA) therapy with Montelukast Sodium INN 10 mg (Montilet 10) in controlling nocturnal asthma symptoms, exercise-induced bronchospasm, and persistent allergic rhinitis.",
-    content: `
-      <h2>Understanding the Pathophysiology of Cysteinyl Leukotrienes</h2>
-      <p>Cysteinyl leukotrienes (LTC4, LTD4, LTE4) are potent inflammatory lipid mediators synthesized from arachidonic acid through the 5-lipoxygenase pathway. In patients with asthma and allergic rhinitis, these mediators bind to high-affinity CysLT1 receptors on airway smooth muscle cells, vascular endothelium, and inflammatory cells.</p>
-
-      <p>Activation of CysLT1 receptors triggers profound bronchoconstriction, hypersecretion of viscous mucus, mucosal edema, and eosinophil migration—producing the hallmark clinical symptoms of wheezing, chest tightness, nocturnal coughing, and seasonal rhinitis.</p>
-
-      <h2>Mechanism and Clinical Pharmacology of Montilet 10</h2>
-      <p><strong>Montilet 10</strong> contains Montelukast Sodium INN 10 mg, an orally active, highly selective antagonist of the CysLT1 receptor. By competitively inhibiting leukotriene binding, Montelukast provides targeted anti-inflammatory action complementary to inhaled corticosteroids (ICS).</p>
-
-      <h3>Key Therapeutic Benefits Demonstrated in Practice:</h3>
-      <ul>
-        <li><strong>Nocturnal Symptom Reduction:</strong> Marked decrease in nighttime asthma awakenings and morning chest tightness, providing 24-hour baseline airway stability.</li>
-        <li><strong>Exercise-Induced Bronchoconstriction (EIB):</strong> Significant attenuation of post-exercise fall in FEV1 when administered once daily in the evening.</li>
-        <li><strong>Concomitant Allergic Rhinitis Relief:</strong> Dual therapeutic coverage reducing nasal congestion, rhinorrhea, and sneezing in patients with combined upper and lower airway disease.</li>
-      </ul>
-
-      <h2>Dosage, Administration & Clinical Safety</h2>
-      <p>For adult and adolescent patients aged 15 years and older, the recommended dosage is one 10 mg tablet once daily taken in the evening, with or without food. Prescribing clinicians are advised to reinforce patient adherence as a continuous maintenance therapy rather than a rescue bronchodilator during acute bronchospasm.</p>
-
-      <p><em>Manufactured under strict WHO-GMP compliance by Amulet Pharmaceuticals Ltd. (Mfg. Lic. 418 & 287) and marketed across Bangladesh by Sanveex Global Health under DGDA registration.</em></p>
-    `.trim(),
-  },
-  {
-    slug: "who-gmp-cleanroom-manufacturing-gazipur",
-    title: "WHO-GMP Manufacturing Standards: Inside the Gazipur Facility Partnership with Amulet Pharmaceuticals",
-    category: "Manufacturing & Quality",
-    type: "FACILITY SPOTLIGHT",
     readTime: "5 min read",
-    authorName: "Quality Assurance Directorate",
-    authorRole: "Technical Operations",
+    authorName: "Medical Affairs Team",
+    authorRole: "Respiratory & Allergy",
     isFeatured: true,
     isActive: true,
-    publishedAt: new Date("2026-02-15T08:15:00Z"),
-    image: "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&q=80&w=1200",
-    excerpt: "Manufactured in partnership with Amulet Pharmaceuticals Ltd. at Singdighi, Gazipur under Drug Licences 418 & 287, Sanveex formulations undergo rigorous Class C/D HVAC filtration, automated optical inspection, and validated in-process controls.",
+    publishedAt: new Date("2026-02-25T10:30:00Z"),
+    image:
+      "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=1200",
+    excerpt:
+      "Evaluating selective leukotriene receptor antagonist therapy with Mont-R (Montelukast Sodium 10 mg) in managing chronic asthma, exercise-induced bronchoconstriction and allergic rhinitis.",
     content: `
-      <h2>A Manufacturing Foundation Built on Quality Assurance</h2>
-      <p>Sanveex Global Health partners exclusively with <strong>Amulet Pharmaceuticals Ltd.</strong>, an advanced pharmaceutical manufacturer operating a state-of-the-art facility located in Singdighi, Mawna, Sreepur, Gazipur, Bangladesh. The facility operates in strict compliance with the World Health Organization's Good Manufacturing Practice (WHO-GMP) code and active Drug Manufacturing Licences No. 418 &amp; 287 issued by the Directorate General of Drug Administration (DGDA).</p>
+      <h2>Targeting Cysteinyl Leukotriene Pathways</h2>
+      <p>Cysteinyl leukotrienes play a central role in airway smooth muscle bronchoconstriction, vascular permeability and eosinophilic inflammation in patients with asthma and allergic rhinitis.</p>
 
-      <h2>Class C and D Cleanroom Architecture</h2>
-      <p>Formulation purity begins with environmental engineering. The Gazipur plant utilizes precision air-handling units (AHUs) with multi-stage HEPA filtration capable of removing 99.97% of airborne particulates down to 0.3 microns. Cleanroom suites maintain:</p>
+      <h2>Clinical Role of Mont-R (Montelukast Sodium 10 mg)</h2>
+      <p><strong>Mont-R</strong> provides selective CysLT1 receptor antagonism in a convenient once-daily oral 10 mg tablet, supporting controller therapy in adults and adolescents alongside physician-guided asthma management plans.</p>
       <ul>
-        <li><strong>Differential Positive Pressure Cascades:</strong> Ensuring air always flows outward from critical processing areas to prevent cross-contamination.</li>
-        <li><strong>Constant Environmental Validation:</strong> Continuous laser particle monitoring, temperature control (20°C ± 2°C), and relative humidity stabilization (below 45% for hygroscopic solid dosages).</li>
-        <li><strong>Laminar Air Flow (LAF) Stations:</strong> Dedicated sterile booths for raw material sampling and active pharmaceutical ingredient (API) dispensing.</li>
+        <li><strong>Nocturnal &amp; Baseline Control:</strong> Helps reduce nighttime symptoms and airway hyperresponsiveness.</li>
+        <li><strong>Exercise-Induced Bronchoconstriction:</strong> Protects against exercise-triggered airflow decline when used as prescribed.</li>
+        <li><strong>Dual Upper &amp; Lower Airway Coverage:</strong> Addresses concomitant seasonal and perennial allergic rhinitis symptoms.</li>
       </ul>
 
-      <h2>Automated High-Speed Packaging & 100% Optical Inspection</h2>
-      <p>Solid oral dosages including <em>Montilet 10</em>, <em>Adcal D</em>, and <em>Xofedin 120</em> are packaged on high-speed thermoforming and cold-form Alu-Alu blister lines. Automated high-resolution optical inspection cameras scrutinize every single pocket for tablet completeness, color consistency, and surface defects before carton sealing.</p>
-
-      <p>Retained reference samples and comprehensive batch production records (BPRs) are archived for every manufactured lot, ensuring total auditability throughout the product shelf life.</p>
+      <p><em>Marketed and distributed in Bangladesh by Sanveex Global Health with Rephco Pharmaceuticals Ltd.</em></p>
     `.trim(),
   },
   {
-    slug: "bone-health-calcium-vitamin-d3-adcal-d",
-    title: "Bone Health in Adult Populations: The Synergistic Role of Calcium Carbonate & Vitamin D3 (Adcal D)",
+    slug: "bone-health-deon-d3-calci-d-plus",
+    title:
+      "Comprehensive Bone Health Support: High-Potency Cholecalciferol (Deon D3) and Calcium + Vitamin D3 (Calci D Plus)",
     category: "Therapeutic Focus",
     type: "CLINICAL UPDATE",
     readTime: "5 min read",
-    authorName: "Clinical Nutrition Team",
-    authorRole: "Medical Affairs",
+    authorName: "Medical Affairs Team",
+    authorRole: "Bone Health Segment",
     isFeatured: false,
     isActive: true,
-    publishedAt: new Date("2026-01-20T11:00:00Z"),
-    image: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&q=80&w=1200",
-    excerpt: "Clinical insights on addressing calcium deficiency and osteoporosis in post-menopausal women and elderly populations using film-coated Calcium Carbonate 500 mg combined with Cholecalciferol (Vitamin D3) 200 IU (Adcal D).",
+    publishedAt: new Date("2026-01-22T11:00:00Z"),
+    image:
+      "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&q=80&w=1200",
+    excerpt:
+      "Addressing widespread Vitamin D deficiency and osteopenia across Bangladesh through complementary options: Deon D3 (Cholecalciferol 200,000 IU) and Calci D Plus (Calcium 500 mg + Vitamin D3 200 IU).",
     content: `
-      <h2>The Silent Epidemic of Osteopenia in South Asia</h2>
-      <p>Osteoporosis and age-related bone mineral density (BMD) loss represent major public health concerns across Bangladesh, particularly among post-menopausal women and elderly adults. Inadequate dietary calcium intake combined with subclinical Vitamin D deficiency accelerates skeletal resorption, significantly increasing the risk of fragility fractures.</p>
+      <h2>Addressing Subclinical Vitamin D &amp; Calcium Deficiency</h2>
+      <p>Vitamin D deficiency and inadequate dietary calcium intake remain widespread across South Asia, contributing to osteopenia, osteoporosis, musculoskeletal weakness and elevated fracture risk among older adults and post-menopausal women.</p>
 
-      <h2>Synergistic Pharmacodynamics of Adcal D</h2>
-      <p>Monotherapy with calcium alone is frequently insufficient due to limited intestinal absorption. <strong>Adcal D</strong> provides a balanced combination of 500 mg Elemental Calcium (as Calcium Carbonate BP 1250 mg) and 200 IU Cholecalciferol (Vitamin D3 BP):</p>
+      <h2>Complementary Bone Health Formulations</h2>
       <ul>
-        <li><strong>Enhanced Active Transport:</strong> Vitamin D3 is metabolized in the liver and kidneys to calcitriol, which induces calcium-binding protein (calbindin-D28k) synthesis in enterocytes, boosting calcium absorption efficiency by over 300%.</li>
-        <li><strong>Parathyroid Hormone (PTH) Suppression:</strong> Adequate serum calcium levels prevent secondary hyperparathyroidism, shutting down osteoclast-mediated bone breakdown.</li>
-        <li><strong>High Bioavailability Salt:</strong> Calcium Carbonate provides 40% elemental calcium by weight, maximizing therapeutic yield in an easily swallowable film-coated tablet.</li>
+        <li><strong>Deon D3 (Cholecalciferol 200,000 IU):</strong> High-potency vitamin D3 formulated for physician-guided correction of clinically confirmed vitamin D deficiency.</li>
+        <li><strong>Calci D Plus (Calcium 500 mg + Vitamin D3 200 IU):</strong> Balanced daily mineral and vitamin D3 supplementation supporting ongoing bone mineralisation, pregnancy, lactation and age-related skeletal preservation.</li>
       </ul>
 
-      <h2>Clinical Indications & Dosage</h2>
-      <p>Adcal D is indicated for the prevention and treatment of osteoporosis, osteomalacia, rickets, and conditions requiring increased calcium supplementation during pregnancy and lactation. The standard adult regimen is one tablet once or twice daily, preferably taken with or immediately after meals to maximize acid-dependent dissolution.</p>
+      <p><em>Marketed and distributed by Sanveex Global Health with Rephco Pharmaceuticals Ltd. Always prescribe and dispense in accordance with approved prescribing information.</em></p>
     `.trim(),
   },
   {
-    slug: "fexofenadine-efficacy-profile-xofedin-120",
-    title: "Second-Generation Antihistamines: Why Fexofenadine (Xofedin 120) is the Preferred Daytime Choice",
+    slug: "fexofenadine-non-sedating-relief-xonad",
+    title:
+      "Non-Sedating Allergy Care: Fexofenadine Hydrochloride 120 mg (Xonad) for Daytime Relief",
     category: "Respiratory & Allergy",
     type: "CLINICAL UPDATE",
     readTime: "4 min read",
-    authorName: "Allergy & Immunology Review Board",
-    authorRole: "Clinical Affairs",
+    authorName: "Medical Affairs Team",
+    authorRole: "Respiratory & Allergy",
     isFeatured: false,
     isActive: true,
     publishedAt: new Date("2026-01-10T14:20:00Z"),
-    image: "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&q=80&w=1200",
-    excerpt: "Why non-sedating H1 receptor antagonists like Fexofenadine Hydrochloride 120 mg (Xofedin 120) provide superior daytime symptom control without cognitive impairment or psychomotor slowing.",
+    image:
+      "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&q=80&w=1200",
+    excerpt:
+      "Why peripherally selective H1 receptor antagonists like Xonad (Fexofenadine Hydrochloride 120 mg) deliver dependable 24-hour symptom relief in allergic rhinitis without daytime sedation.",
     content: `
-      <h2>The Challenge of First-Generation Antihistamine Sedation</h2>
-      <p>First-generation antihistamines readily cross the blood-brain barrier, occupying central H1 receptors and inducing profound drowsiness, impaired psychomotor performance, and reduced daytime work efficiency. In professional and student populations, this sedative burden can severely impact daily functioning.</p>
-
-      <h2>Peripheral Selectivity of Xofedin 120</h2>
-      <p><strong>Xofedin 120</strong> contains Fexofenadine Hydrochloride USP 120 mg, the active carboxylic acid metabolite of terfenadine. Due to its zwitterionic molecular structure, Fexofenadine demonstrates virtually zero penetration through the blood-brain barrier, offering genuine non-sedating relief.</p>
+      <h2>Avoiding First-Generation Antihistamine Sedation</h2>
+      <p>Unlike first-generation antihistamines that cross the blood-brain barrier and cause drowsiness, <strong>Xonad</strong> (Fexofenadine Hydrochloride 120 mg) offers peripherally selective H1 receptor blockade that preserves daytime alertness and productivity.</p>
 
       <h3>Clinical Highlights:</h3>
       <ul>
-        <li><strong>Rapid 1-Hour Onset:</strong> Clinically proven reduction in sneezing, ocular itching, and watery rhinorrhea within 60 minutes of oral administration.</li>
-        <li><strong>True 24-Hour Duration:</strong> Convenient once-daily dosing sustaining continuous H1 blockade throughout the working day and overnight.</li>
-        <li><strong>Clean Cardiac Profile:</strong> Devoid of cardiotoxic QT-prolongation effects associated with older second-generation compounds.</li>
+        <li><strong>24-Hour Coverage:</strong> Once-daily 120 mg dosing for continuous relief of sneezing, rhinorrhea and itchy/watery eyes.</li>
+        <li><strong>Non-Sedating Profile:</strong> Minimal central nervous system penetration for working adults and students.</li>
+        <li><strong>Broad Allergic Utility:</strong> Indicated for seasonal allergic rhinitis and chronic idiopathic urticaria.</li>
       </ul>
 
-      <p>Xofedin 120 is indicated for seasonal allergic rhinitis and chronic idiopathic urticaria in adults and adolescents aged 12 years and older.</p>
+      <p><em>Marketed and distributed by Sanveex Global Health with Rephco Pharmaceuticals Ltd.</em></p>
     `.trim(),
   },
   {
-    slug: "dgda-serialization-2d-datamatrix-tracking",
-    title: "DGDA Regulatory Compliance: Sanveex Deploys 2D DataMatrix Tracking for Patient Safety",
+    slug: "dgda-compliance-supply-chain-accountability",
+    title:
+      "Quality & Compliance First: Documentation, Traceability and Ethical Promotion at Sanveex",
     category: "Regulatory Affairs",
     type: "PRESS RELEASE",
-    readTime: "5 min read",
-    authorName: "Regulatory Affairs Department",
+    readTime: "4 min read",
+    authorName: "Regulatory & Quality Directorate",
     authorRole: "Quality & Compliance",
     isFeatured: false,
     isActive: true,
     publishedAt: new Date("2025-12-18T09:45:00Z"),
-    image: "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&q=80&w=1200",
-    excerpt: "In full alignment with Directorate General of Drug Administration (DGDA) directives, Sanveex Global Health implements GS1-compliant 2D DataMatrix barcode serialization across all product packaging for anti-counterfeiting verification.",
+    image:
+      "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&q=80&w=1200",
+    excerpt:
+      "How Sanveex Global Health upholds patient safety through Bangladesh regulatory responsibility, complete product documentation, supply-chain accountability and approved-information promotion.",
     content: `
-      <h2>Safeguarding Medicine Integrity from Factory to Patient</h2>
-      <p>The global proliferation of substandard and falsified medical products represents a critical threat to patient safety. In response, Sanveex Global Health, in coordination with our manufacturing partner Amulet Pharmaceuticals Ltd., has deployed GS1-compliant 2D DataMatrix serialized barcoding across our complete commercial pharmaceutical portfolio.</p>
+      <h2>Patient Safety Remains Our Highest Priority</h2>
+      <p>Across every therapeutic segment — from our commercial portfolio with <strong>Rephco Pharmaceuticals Ltd.</strong> to our upcoming biological collaboration with <strong>Ichor Biologics</strong> — Sanveex Global Health embeds quality and regulatory compliance into every step of commercial operations.</p>
 
-      <h2>How Serialized Verification Works</h2>
-      <p>Every individual Sanveex carton features a unique, machine-readable 2D DataMatrix code encoding four critical data points:</p>
+      <h2>Five Core Compliance Pillars</h2>
       <ul>
-        <li><strong>Global Trade Item Number (GTIN):</strong> Standardized international product identification code.</li>
-        <li><strong>Individual Serial Number:</strong> Unique randomized alphanumeric identifier assigned to each unit.</li>
-        <li><strong>Batch / Lot Number:</strong> Traceable link to specific manufacturing and analytical records.</li>
-        <li><strong>Expiration Date:</strong> Verification against dispensing expired formulations.</li>
+        <li><strong>Patient Safety First:</strong> Pharmacovigilance vigilance and rapid escalation of any safety or quality signal.</li>
+        <li><strong>Bangladesh Regulatory Responsibility:</strong> Full coordination with Directorate General of Drug Administration (DGDA) requirements.</li>
+        <li><strong>Documentation &amp; Traceability:</strong> Auditable batch documentation and controlled storage records.</li>
+        <li><strong>Ethical Promotion:</strong> Medical engagement supported strictly by approved product information.</li>
+        <li><strong>Supply-Chain Accountability:</strong> End-to-end oversight across hospital, ICU and pharmacy distribution channels.</li>
       </ul>
-
-      <p>This verification infrastructure enables pharmacists and healthcare providers to authenticate medicine legitimacy instantaneously using standard optical scanners, assuring patients of genuine, DGDA-approved formulations.</p>
     `.trim(),
   },
 ];
 
+const LEGACY_ARTICLE_SLUGS = [
+  "jpm-conference",
+  "acquisition",
+  "clinical-data",
+  "nationwide-cold-chain-expansion",
+  "clinical-review-montelukast-montilet-10",
+  "who-gmp-cleanroom-manufacturing-gazipur",
+  "bone-health-calcium-vitamin-d3-adcal-d",
+  "fexofenadine-efficacy-profile-xofedin-120",
+  "dgda-serialization-2d-datamatrix-tracking",
+];
+
 async function seedArticles() {
-  console.log("🌱 Seeding relevant Sanveex news & clinical articles...");
+  console.log("🌱 Seeding Sanveex news & clinical articles...");
 
   for (const article of relevantArticles) {
     const upserted = await prisma.article.upsert({
@@ -233,14 +242,14 @@ async function seedArticles() {
     console.log(`✅ Seeded article: [${upserted.category}] ${upserted.title}`);
   }
 
-  // Deactivate old placeholder template articles if present
-  const oldSlugs = ["jpm-conference", "acquisition", "clinical-data"];
   await prisma.article.updateMany({
-    where: { slug: { in: oldSlugs } },
+    where: { slug: { in: LEGACY_ARTICLE_SLUGS } },
     data: { isActive: false, isFeatured: false },
   });
 
-  console.log("✨ Successfully seeded 6 relevant Sanveex news & clinical articles!");
+  console.log(
+    `✨ Successfully seeded ${relevantArticles.length} Sanveex news & clinical articles!`,
+  );
 }
 
 seedArticles()

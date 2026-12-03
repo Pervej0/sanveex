@@ -15,21 +15,26 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://sanveex.com"),
   title: {
     default:
-      "Sanveex Global Health — Pharmaceutical Marketing & Distribution",
+      "Sanveex Global Health — Connecting People with Science",
     template: "%s | Sanveex Global Health",
   },
   description:
-    "Sanveex Global Health is a Bangladesh-based pharmaceutical marketing and distribution company delivering WHO-GMP quality medicines in partnership with Amulet Pharmaceuticals Ltd.",
+    "Sanveex Global Health is a partnership-driven pharmaceutical marketing and distribution company in Bangladesh delivering quality-assured medicines with Rephco Pharmaceuticals Ltd. and advancing biological and critical-care access.",
   keywords: [
     "Sanveex Global Health",
+    "Connecting People with Science",
     "pharmaceutical distribution Bangladesh",
     "pharmaceutical marketing company Dhaka",
-    "Amulet Pharmaceuticals",
+    "Rephco Pharmaceuticals Ltd.",
+    "Ichor Biologics",
     "WHO-GMP medicines",
-    "generic medicine Bangladesh",
-    "Montilet 10",
-    "Adcal D",
-    "Xofedin 120",
+    "Mont-R",
+    "Xonad",
+    "Keor DS",
+    "Deon D3",
+    "Calci D Plus",
+    "HEMALB",
+    "Human Albumin 20%",
   ],
   authors: [{ name: "Sanveex Global Health" }],
   creator: "Sanveex Global Health",
@@ -38,9 +43,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://sanveex.com",
-    title: "Sanveex Global Health — Pharmaceutical Marketing & Distribution",
+    title: "Sanveex Global Health — Connecting People with Science",
     description:
-      "Quality-assured medicines, ethical marketing and reliable nationwide distribution across Bangladesh.",
+      "Partnership-driven pharmaceutical marketing and distribution across respiratory, anti-infective, bone health, specialty, biological and critical-care segments in Bangladesh.",
     siteName: "Sanveex Global Health",
     locale: "en_US",
     images: [

@@ -48,8 +48,8 @@ const departmentContacts = [
   {
     title: "Business Development",
     description:
-      "Distribution partnerships, institutional supply and tenders.",
-    email: "info@sanveex.com",
+      "Manufacturer partnerships, international sourcing, institutional supply and distribution.",
+    email: company.contact.businessEmail,
     icon: Building2,
   },
   {
@@ -92,12 +92,24 @@ export default async function ContactPage() {
             {/* Primary contact card */}
             <div className="lg:col-span-5">
               <div className="rounded-2xl border border-border bg-navy-50/70 p-6 sm:p-8">
-                <h2 className="text-lg font-bold">Registered office</h2>
+                <h2 className="text-lg font-bold">Our Offices</h2>
 
                 <ul className="mt-5 space-y-4 text-sm">
                   <li className="flex gap-3">
                     <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-teal-500" />
                     <span className="leading-relaxed text-navy-800">
+                      <strong className="block text-xs uppercase tracking-wider text-primary">
+                        {company.address.corporateTitle}
+                      </strong>
+                      {company.address.corporateLine}
+                    </span>
+                  </li>
+                  <li className="flex gap-3">
+                    <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-teal-500" />
+                    <span className="leading-relaxed text-navy-800">
+                      <strong className="block text-xs uppercase tracking-wider text-primary">
+                        {company.address.registeredTitle}
+                      </strong>
                       {address}
                     </span>
                   </li>
@@ -112,12 +124,20 @@ export default async function ContactPage() {
                   </li>
                   <li className="flex gap-3">
                     <Mail className="mt-0.5 h-4 w-4 shrink-0 text-brand-teal-500" />
-                    <a
-                      href={`mailto:${email}`}
-                      className="font-medium text-navy-800 transition-colors hover:text-primary"
-                    >
-                      {email}
-                    </a>
+                    <div className="flex flex-col gap-1">
+                      <a
+                        href={`mailto:${company.contact.businessEmail}`}
+                        className="font-medium text-navy-800 transition-colors hover:text-primary"
+                      >
+                        {company.contact.businessEmail}
+                      </a>
+                      <a
+                        href={`mailto:${email}`}
+                        className="text-xs font-medium text-muted-foreground transition-colors hover:text-primary"
+                      >
+                        {email}
+                      </a>
+                    </div>
                   </li>
                   <li className="flex gap-3">
                     <Clock className="mt-0.5 h-4 w-4 shrink-0 text-brand-teal-500" />
@@ -194,7 +214,7 @@ export default async function ContactPage() {
                 />
                 <div className="flex items-center justify-between gap-4 border-t border-border bg-white px-5 py-3">
                   <p className="text-xs leading-snug text-muted-foreground">
-                    {company.address.full}
+                    {company.address.corporateLine}
                   </p>
                   <a
                     href="https://www.google.com/maps/search/?api=1&query=Farmgate,+Dhaka+1215,+Bangladesh"

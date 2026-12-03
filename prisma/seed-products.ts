@@ -2,7 +2,7 @@
  * Seeds the Sanveex product catalogue into MongoDB.
  *
  * Idempotent — safe to re-run. Products are matched by `slug` and updated in
- * place, so dashboard edits to unrelated fields are preserved.
+ * place, while retired legacy slugs are deactivated cleanly.
  *
  * Run:  npm run seed:products
  */
@@ -10,6 +10,9 @@
 import "dotenv/config";
 import prisma from "@/lib/prisma";
 import { categories, products } from "@/lib/product-data";
+
+const LEGACY_PRODUCT_SLUGS = ["montilet-10", "adcal-d", "xofedin-120"];
+const LEGACY_CATEGORY_SLUGS = ["bone-nutritional-health"];
 
 async function seedCategories() {
   for (const category of categories) {
@@ -31,6 +34,11 @@ async function seedCategories() {
     });
     console.log(`  ✓ category: ${category.name}`);
   }
+
+  await prisma.category.updateMany({
+    where: { slug: { in: LEGACY_CATEGORY_SLUGS } },
+    data: { isActive: false },
+  });
 }
 
 async function seedProducts() {
@@ -77,6 +85,11 @@ async function seedProducts() {
       `  ✓ product: ${product.name} (${product.genericName}) → /products/${product.slug}`,
     );
   }
+
+  await prisma.product.updateMany({
+    where: { slug: { in: LEGACY_PRODUCT_SLUGS } },
+    data: { isActive: false, isFeatured: false },
+  });
 }
 
 async function main() {

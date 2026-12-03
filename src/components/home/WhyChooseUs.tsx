@@ -35,6 +35,41 @@ function getIcon(name: string) {
   return <IconComponent className="h-4 w-4 sm:h-5 sm:w-5" strokeWidth={1.9} />;
 }
 
+const DEFAULT_OFFERINGS: WhyChooseUsEntry[] = [
+  {
+    id: "offer-marketing",
+    title: "Pharmaceutical Marketing",
+    description:
+      "Brand development through structured marketing, medical engagement and ethical promotion.",
+    icon: "Megaphone",
+    position: "left",
+  },
+  {
+    id: "offer-biologics",
+    title: "Biological & Specialty Medicines",
+    description:
+      "Access to specialized products, plasma-derived biologics and critical-care therapeutics.",
+    icon: "FlaskConical",
+    position: "left",
+  },
+  {
+    id: "offer-distribution",
+    title: "Distribution & Commercial Ops",
+    description:
+      "Reliable commercial channels serving hospitals, ICU departments, pharmacies and clinics.",
+    icon: "Truck",
+    position: "right",
+  },
+  {
+    id: "offer-international",
+    title: "International Business Dev.",
+    description:
+      "Strategic manufacturer relationships for sourcing, distribution and long-term growth.",
+    icon: "Globe2",
+    position: "right",
+  },
+];
+
 export default function AboutSection({
   entries = [],
   sectionData,
@@ -42,16 +77,16 @@ export default function AboutSection({
   const eyebrow = sectionData?.eyebrow || "Who We Are";
   const title =
     sectionData?.title ||
-    "A Bangladeshi pharmaceutical company built on quality and trust";
+    "Connecting People with Science through enduring healthcare partnerships";
   const image = resolveImageSrc(sectionData?.image, "/about.jpeg")!;
   const paragraphs = sectionData?.description
     ? sectionData.description.split("\n").filter((p) => p.trim() !== "")
     : [
-        "Sanveex Global Health markets and distributes a growing portfolio of quality-assured medicines across Bangladesh. We work in close partnership with Amulet Pharmaceuticals Ltd., a WHO-GMP compliant manufacturer, to bring reliable, affordable therapies to clinicians and patients.",
-        "From regulatory approval and medical affairs to warehousing and nationwide distribution, every step of our value chain is documented, auditable and aligned with the standards set by the Directorate General of Drug Administration (DGDA).",
+        "Sanveex Global Health is an emerging, partnership-driven pharmaceutical marketing and distribution company based in Bangladesh, focused on improving access to quality-assured medicines and healthcare solutions across pharmaceutical, specialty medicine, biological and critical-care segments.",
+        "We market and distribute our core pharmaceutical portfolio with Rephco Pharmaceuticals Ltd. and are advancing a biological collaboration with Ichor Biologics for Human Albumin 20% (HEMALB) — guided by quality, strong partnerships, sustainable development and the pledge that patient safety remains our highest priority.",
       ];
 
-  const highlights = entries.slice(0, 4);
+  const highlights = (entries.length > 0 ? entries : DEFAULT_OFFERINGS).slice(0, 4);
   const mid = Math.ceil(highlights.length / 2);
   const leftNodes = highlights.slice(0, mid);
   const rightNodes = highlights.slice(mid);
@@ -185,26 +220,26 @@ export default function AboutSection({
             {
               icon: LucideIcons.ShieldCheck,
               value: "WHO-GMP",
-              label: "Certified Manufacturing",
-              subtext: "Amulet Pharma Gazipur Plant",
+              label: "Quality-Driven Partner",
+              subtext: "Rephco Pharmaceuticals Ltd.",
             },
             {
               icon: LucideIcons.FileCheck2,
               value: "DGDA",
-              label: "Approved Formulations",
-              subtext: "Active Mfg. Licenses 418 & 287",
+              label: "Regulatory Compliance",
+              subtext: "Documentation & traceability",
             },
             {
-              icon: LucideIcons.MapPin,
-              value: "64",
-              label: "Districts Covered",
-              subtext: "Nationwide cold-chain distribution",
+              icon: LucideIcons.Layers,
+              value: "6",
+              label: "Therapeutic Segments",
+              subtext: "Pharma, Specialty, Biologics & ICU",
             },
             {
-              icon: LucideIcons.QrCode,
+              icon: LucideIcons.HeartHandshake,
               value: "100%",
-              label: "Batch Traceability",
-              subtext: "End-to-end serialized monitoring",
+              label: "Patient Safety Focus",
+              subtext: "Ethical, approved-info promotion",
             },
           ].map((stat, i) => (
             <div

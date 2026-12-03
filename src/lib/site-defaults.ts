@@ -21,24 +21,24 @@ export type DefaultSlide = {
 export const defaultSlides: DefaultSlide[] = [
   {
     id: "default-1",
-    subtitle: "Pharmaceutical Marketing & Distribution",
+    subtitle: "Connecting People with Science",
     title: "Quality-assured medicines for a healthier Bangladesh",
     description:
-      "Sanveex Global Health brings WHO-GMP manufactured, DGDA-registered therapies to clinicians, pharmacies and hospitals through an ethical, fully documented distribution network.",
+      "Sanveex Global Health is a partnership-driven pharmaceutical marketing and distribution company delivering WHO-GMP quality formulations with Rephco Pharmaceuticals Ltd. across hospitals, pharmacies and healthcare institutions.",
     buttonText: "Explore our portfolio",
-    buttonLink: "/products/overview",
+    buttonLink: "/products",
     secondaryButtonText: "About Sanveex",
     secondaryButtonLink: "/about/overview",
     backgroundImage: "/hero1.jpeg",
   },
   {
     id: "default-2",
-    subtitle: "Respiratory & Allergy",
-    title: "Evidence-based therapies for everyday clinical practice",
+    subtitle: "Biologics & Critical Care · Ichor Biologics Collaboration",
+    title: "Expanding access to specialty & plasma-derived therapeutics",
     description:
-      "From leukotriene receptor antagonists to non-sedating antihistamines and calcium supplementation — our portfolio is built around the conditions clinicians see most.",
+      "Extending beyond conventional pharmaceuticals into hospital and ICU care — preparing institutional pathways for Human Albumin 20% (HEMALB) alongside our Respiratory, Anti-infective and Bone Health portfolio.",
     buttonText: "View products",
-    buttonLink: "/products/overview",
+    buttonLink: "/products",
     secondaryButtonText: "Medical information",
     secondaryButtonLink: "/products/medical-info",
     backgroundImage: "/hero2.jpeg",
@@ -46,12 +46,12 @@ export const defaultSlides: DefaultSlide[] = [
   {
     id: "default-3",
     subtitle: "Quality & Compliance",
-    title: "Every batch traceable, every claim documented",
+    title: "Patient safety remains our highest priority",
     description:
-      "Batch documentation, stability data and retention samples are maintained for full traceability — with pharmacovigilance oversight across the product life cycle.",
+      "Guided by Bangladesh regulatory responsibility, complete documentation, supply-chain traceability and ethical promotion supported strictly by approved product information.",
     buttonText: "Our quality standards",
     buttonLink: "/products/quality",
-    secondaryButtonText: "Contact us",
+    secondaryButtonText: "Partner with us",
     secondaryButtonLink: "/contact",
     backgroundImage: "/about.jpeg",
   },
@@ -61,34 +61,35 @@ export const defaultSlides: DefaultSlide[] = [
 export const defaultFaqs = [
   {
     id: "default-faq-1",
-    question: "Where can I buy Sanveex products?",
+    question: "Where can I obtain Sanveex Global Health products?",
     answer:
-      "Sanveex products are available through licensed pharmacies, hospitals and clinic dispensaries across Bangladesh. If you cannot find a product locally, contact us and our distribution team will direct you to the nearest stockist.",
+      "Sanveex products — marketed and distributed in partnership with Rephco Pharmaceuticals Ltd. — are supplied through licensed pharmacies, hospitals and healthcare institutions across Bangladesh. Contact our commercial team if you need assistance locating a distributor in your area.",
   },
   {
     id: "default-faq-2",
-    question: "Are your medicines safe to use during pregnancy?",
+    question: "Which therapeutic segments does Sanveex serve?",
     answer:
-      "Only a registered physician can assess the suitability of any medicine during pregnancy. Please do not start, stop or change any therapy without professional medical advice, and always follow the approved prescribing information.",
+      "Our portfolio and strategic pipeline span six scientific fields: Respiratory & Allergy (Mont-R, Xonad), Anti-infective (Keor DS), Bone Health (Deon D3, Calci D Plus), Specialty Medicines, Biological Products and Critical Care (including HEMALB Human Albumin 20% in collaboration with Ichor Biologics).",
   },
   {
     id: "default-faq-3",
     question: "How do I report a side effect or quality complaint?",
     answer:
-      "Contact our pharmacovigilance team at info@sanveex.com with the product name, batch number and a description of the event. We acknowledge all reports within one business day and forward serious cases to the DGDA as required.",
+      "Patient safety remains our highest priority. Contact our pharmacovigilance team at info@sanveex.com with the product name, batch number and event details. We acknowledge reports within one business day and comply fully with DGDA reporting requirements.",
   },
   {
     id: "default-faq-4",
-    question: "How can my pharmacy or hospital stock Sanveex products?",
+    question:
+      "How can an international manufacturer or local distributor partner with Sanveex?",
     answer:
-      "We supply through a network of authorised distributors. Send your trade licence details to our commercial team and we will connect you with the distributor responsible for your district.",
+      "We bridge reputable local and international manufacturers with Bangladesh's healthcare sector through medical marketing, regulatory coordination, distribution management and account management. Reach out to masnad.ali@sanveex.com or use our contact form to discuss partnership opportunities.",
   },
 ];
 
 export const defaultFaqSection = {
-  title: "Questions from healthcare professionals",
+  title: "Questions from healthcare professionals & partners",
   description:
-    "Answers to the questions we receive most often from clinicians, pharmacists and patients about our products, quality systems and reporting channels.",
-  buttonText: "Still have a question? Contact our medical team",
+    "Answers to the questions we receive most often from clinicians, hospitals, pharmacists and pharmaceutical partners about our portfolio, quality systems and collaboration channels.",
+  buttonText: "Still have a question? Contact our team",
   buttonLink: "/contact",
 };

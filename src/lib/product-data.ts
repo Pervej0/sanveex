@@ -3,14 +3,18 @@
  *
  * Single source of truth for:
  *   1. `prisma/seed-products.ts` (writes the catalogue into MongoDB), and
- *   2. the public site fallback (`getFeaturedProducts` / listing / detail page),
+ *   2. the public site fallback (`listProducts` / listing / detail page),
  *      so the website never renders empty if the database is unreachable.
  *
- * Authentic data derived directly from the 4 approved Sanveex product-label images:
- *   - 1.jpeg: Montilet 10 (Montelukast INN 10 mg)
- *   - 2.jpeg: Adcal D (Calcium & Vitamin D3)
- *   - 3.jpeg: Xofedin 120 Side Panel (Manufacturer & Marketer)
- *   - 4.jpeg: Xofedin 120 (Fexofenadine Hydrochloride BP 120 mg)
+ * Portfolio aligned with the Sanveex Global Health Business Portfolio:
+ *   - Current Portfolio (Marketed & distributed with Rephco Pharmaceuticals Ltd.):
+ *       • Mont-R (Montelukast Sodium 10 mg) — Respiratory & Allergy
+ *       • Xonad (Fexofenadine Hydrochloride 120 mg) — Respiratory & Allergy
+ *       • Keor DS (Cefixime Trihydrate 400 mg) — Anti-infective
+ *       • Deon D3 (Cholecalciferol 200,000 IU) — Bone Health
+ *       • Calci D Plus (Calcium + Vitamin D3 500 mg + 200 IU) — Bone Health
+ *   - Biological Collaboration (Ichor Biologics — in preparation):
+ *       • HEMALB (Human Albumin 20%) — Biological & Critical Care
  */
 
 export type ProductSpec = { label: string; value: string };
@@ -57,95 +61,95 @@ export const categories: SanveexCategory[] = [
     name: "Respiratory & Allergy",
     slug: "respiratory-allergy",
     description:
-      "Targeted therapies for asthma, allergic rhinitis and histamine-mediated hypersensitivity conditions.",
+      "Allergy management and respiratory healthcare formulations for asthma and allergic rhinitis.",
     order: 1,
   },
   {
-    name: "Bone & Nutritional Health",
-    slug: "bone-nutritional-health",
+    name: "Anti-infective",
+    slug: "anti-infective",
     description:
-      "High-potency calcium, vitamin D3 and essential mineral supplementation for musculoskeletal integrity and metabolic wellbeing.",
+      "Quality-assured pharmaceutical solutions for bacterial and infectious conditions.",
     order: 2,
+  },
+  {
+    name: "Bone Health",
+    slug: "bone-health",
+    description:
+      "Calcium and vitamin D3 supplementation supporting musculoskeletal and skeletal integrity.",
+    order: 3,
+  },
+  {
+    name: "Biological & Critical Care",
+    slug: "biological-critical-care",
+    description:
+      "Plasma-derived biological medicines and hospital-based critical-care therapeutics.",
+    order: 4,
   },
 ];
 
 export const products: SanveexProduct[] = [
   {
-    name: "Montilet 10",
-    slug: "montilet-10",
-    brandBangla: "মন্টিলেট® ১০",
-    genericName: "Montelukast Sodium INN",
-    genericBangla: "মন্টেলুকাস্ট আইএনএন ১০ মি.গ্রা.",
+    name: "Mont-R",
+    slug: "mont-r",
+    genericName: "Montelukast Sodium",
     strength: "10 mg",
     therapeuticClass: "Leukotriene Receptor Antagonist (LTRA)",
     dosageForm: "Film-coated Tablet",
-    dosageFormBangla: "ফিল্ম-কোটেড ট্যাবলেট",
-    packSize: "3 × 10 tablets",
-    packSizeBangla: "৩ × ১০ ট্যাবলেট",
+    packSize: "Prescription Pack",
     category: "respiratory-allergy",
     description:
-      "Montelukast 10 mg film-coated tablets — a once-daily selective leukotriene receptor antagonist indicated for the prophylaxis and chronic management of asthma, prevention of exercise-induced bronchoconstriction, and relief of allergic rhinitis.",
+      "Montelukast Sodium 10 mg — a selective leukotriene receptor antagonist for the prophylaxis and chronic management of asthma, exercise-induced bronchoconstriction, and allergic rhinitis.",
     content:
-      "<p><strong>Montilet® 10</strong> contains montelukast sodium, a selective cysteinyl leukotriene receptor antagonist (CysLT<sub>1</sub>). By selectively binding to CysLT<sub>1</sub> receptors in airway smooth muscle and inflammatory cells, Montilet 10 inhibits bronchoconstriction, airway edema, mucus hypersecretion and inflammatory cell recruitment.</p>" +
-      "<p>It is indicated as maintenance controller therapy for the prophylaxis and chronic management of asthma in adults and adolescents aged 15 years and older, prevention of exercise-induced bronchoconstriction (EIB), and symptomatic relief of seasonal and perennial allergic rhinitis.</p>" +
-      "<p>Marketed and distributed nationwide across Bangladesh by <strong>SANVEEX GLOBAL HEALTH</strong> (3/8, Pirerbag, Mirpur-2, Dhaka) and manufactured under strict WHO-GMP compliance by <strong>Amulet Pharmaceuticals Ltd.</strong> (Mfg. Lic. No. 418 & 287, MA No. 246-41-018).</p>",
-    image: "/products/montilet-10.webp",
-    gallery: ["/products/montilet-10-label.webp", "/1.jpeg"],
+      "<p><strong>Mont-R</strong> contains Montelukast Sodium 10 mg, a selective cysteinyl leukotriene receptor antagonist (CysLT<sub>1</sub>) designed to inhibit leukotriene-mediated bronchoconstriction, airway inflammation and edema.</p>" +
+      "<p>Indicated for the prophylaxis and chronic treatment of asthma, prevention of exercise-induced bronchoconstriction, and symptomatic relief of seasonal and perennial allergic rhinitis in appropriate patient populations.</p>" +
+      "<p>Marketed and distributed nationwide across Bangladesh by <strong>Sanveex Global Health</strong> in partnership with <strong>Rephco Pharmaceuticals Ltd.</strong> under WHO-GMP quality standards.</p>",
+    image: "/products/mont-r.webp",
+    gallery: [],
     features: [
-      "Convenient once-daily evening dosing enhances patient compliance",
-      "Dual therapeutic action: manages asthma and relieves allergic rhinitis",
-      "Inhibits cysteinyl leukotriene-mediated airway inflammation and bronchospasm",
-      "Manufactured in state-of-the-art WHO-GMP facility by Amulet Pharmaceuticals",
-      "Approved by DGDA Bangladesh (MA No. 246-41-018)",
+      "Selective CysLT1 receptor blockade targeting airway inflammation and bronchospasm",
+      "Convenient once-daily dosing schedule supporting patient adherence",
+      "Dual utility across chronic asthma maintenance and allergic rhinitis",
+      "Marketed & distributed with Rephco Pharmaceuticals Ltd.",
+      "Backed by Sanveex batch documentation and pharmacovigilance oversight",
     ],
     specifications: [
-      { label: "Brand Name", value: "Montilet® 10 (মন্টিলেট® ১০)" },
-      { label: "Generic Name", value: "Montelukast Sodium INN" },
-      { label: "Strength", value: "Montelukast 10 mg (equivalent to Montelukast Sodium INN)" },
-      { label: "Dosage Form", value: "Film Coated Tablet (ফিল্ম-কোটেড ট্যাবলেট)" },
-      { label: "Pack Size", value: "3 × 10 Film Coated Tablets (৩ × ১০ ট্যাবলেট)" },
+      { label: "Brand Name", value: "Mont-R" },
+      { label: "Generic Name", value: "Montelukast Sodium" },
+      { label: "Strength", value: "10 mg" },
+      { label: "Therapeutic Segment", value: "Respiratory & Allergy" },
       { label: "Therapeutic Class", value: "Leukotriene Receptor Antagonist (LTRA)" },
-      { label: "Marketing Authorisation (MA) No.", value: "246-41-018" },
-      { label: "Manufacturing Licence No.", value: "418 & 287" },
-      {
-        label: "Manufacturer",
-        value: "Amulet Pharmaceuticals Ltd., Singdighi, Mawna, Sreepur, Gazipur, Bangladesh",
-      },
+      { label: "Dosage Form", value: "Film-coated Tablet" },
+      { label: "Manufacturing Partner", value: "Rephco Pharmaceuticals Ltd." },
       {
         label: "Marketed & Distributed By",
-        value: "SANVEEX GLOBAL HEALTH, 3/8, Pirerbag (60 feet), Mirpur-2, Dhaka - 1216",
+        value: "Sanveex Global Health, Bangladesh",
       },
     ],
     clinical: [
       {
-        label: "Composition (English & Bangla)",
+        label: "Composition",
         value:
-          "Each film-coated tablet contains: Montelukast Sodium INN equivalent to Montelukast 10 mg.\n(প্রতিটি ফিল্ম কোটেড ট্যাবলেটে আছে মন্টেলুকাস্ট সোডিয়াম আইএনএন যা মন্টেলুকাস্ট ১০ মি.গ্রা. এর সমতুল্য।)",
+          "Each film-coated tablet contains Montelukast Sodium equivalent to Montelukast 10 mg.",
       },
       {
         label: "Indications",
         value:
-          "1. Prophylaxis and chronic treatment of bronchial asthma in adults and adolescents aged 15 years and older.\n2. Prevention of exercise-induced bronchoconstriction (EIB).\n3. Relief of symptoms of seasonal and perennial allergic rhinitis in patients with concomitant asthma or allergic diathesis.",
+          "Prophylaxis and chronic management of bronchial asthma, prevention of exercise-induced bronchoconstriction (EIB), and relief of seasonal and perennial allergic rhinitis as directed by a registered physician.",
       },
       {
         label: "Dosage & Administration",
         value:
-          "Adults and adolescents 15 years of age and older: One tablet (10 mg) once daily.\n• For Asthma: Take once daily in the evening.\n• For Allergic Rhinitis: Take once daily at approximately the same time each day.\n• For Exercise-Induced Bronchoconstriction: Take one tablet at least 2 hours before exercise.\n(শুধুমাত্র রেজিস্টার্ড চিকিৎসকের ব্যবস্থাপত্র অনুযায়ী সেব্য। নির্দেশনা ও সেবন বিধি: ভিতরের নির্দেশনামা দেখুন।)",
+          "Adults and adolescents (15 years and older): One 10 mg tablet once daily in the evening, or as prescribed by a registered physician. Refer to approved prescribing information for full posology.",
       },
       {
-        label: "Contraindications",
+        label: "Contraindications & Precautions",
         value:
-          "Known hypersensitivity to montelukast sodium or to any inactive excipient in the tablet formulation.",
-      },
-      {
-        label: "Precautions & Warnings",
-        value:
-          "Montilet 10 is not indicated for the treatment of acute bronchospasm or asthma attacks. Patients must keep their rapid-acting rescue inhaler readily available. Monitor patients for potential neuropsychiatric symptoms; if mood changes occur, consult a healthcare provider promptly.",
+          "Contraindicated in patients with known hypersensitivity to montelukast or any excipient. Not indicated for the reversal of acute asthma attacks; patients should keep rescue bronchodilator therapy accessible.",
       },
       {
         label: "Storage & Handling",
         value:
-          "Store below 30°C in a dry place, protected from direct light and moisture. Keep all medicines strictly out of the reach of children.\n(সকল ঔষধ শিশুদের নাগালের বাহিরে রাখুন। আলো থেকে দূরে, শুষ্ক ও ঠান্ডা স্থানে রাখুন।)",
+          "Store below 30°C in a dry place, protected from light and moisture. Keep all medicines out of the reach of children.",
       },
     ],
     links: [],
@@ -155,89 +159,70 @@ export const products: SanveexProduct[] = [
   },
 
   {
-    name: "Adcal D",
-    slug: "adcal-d",
-    brandBangla: "এডক্যাল ডি",
-    genericName: "Calcium Carbonate BP & Cholecalciferol USP",
-    genericBangla: "ক্যালসিয়াম ও ভিটামিন ডি৩",
-    strength: "500 mg Elemental Calcium + 200 IU Vitamin D3",
-    therapeuticClass: "Calcium & Vitamin D3 Supplement",
+    name: "Xonad",
+    slug: "xonad",
+    genericName: "Fexofenadine Hydrochloride",
+    strength: "120 mg",
+    therapeuticClass: "Second-Generation Non-Sedating H1 Antihistamine",
     dosageForm: "Film-coated Tablet",
-    dosageFormBangla: "ফিল্ম-কোটেড ট্যাবলেট",
-    packSize: "30 tablets",
-    packSizeBangla: "৩০ ট্যাবলেট",
-    category: "bone-nutritional-health",
+    packSize: "Prescription Pack",
+    category: "respiratory-allergy",
     description:
-      "Calcium Carbonate BP 1250 mg (providing 500 mg elemental calcium) with Cholecalciferol USP (Vitamin D3) 200 IU — a balanced bone-mineral formulation for the prevention and treatment of osteoporosis, osteomalacia, rickets, and calcium deficiency states.",
+      "Fexofenadine Hydrochloride 120 mg — a fast-acting, once-daily non-sedating H1 antihistamine for 24-hour relief of seasonal allergic rhinitis and chronic idiopathic urticaria.",
     content:
-      "<p><strong>Adcal D (এডক্যাল ডি)</strong> provides an optimal synergistic combination of elemental calcium and cholecalciferol (vitamin D<sub>3</sub>) in an easy-to-swallow film-coated tablet. Vitamin D<sub>3</sub> facilitates intestinal active calcium absorption and governs osteoblast mineralisation, ensuring optimal skeletal density and neuromuscular integrity.</p>" +
-      "<p><strong>Clinical Indications (Approved Label):</strong> Calcium and vitamin D3 are used for the treatment of osteoporosis, osteomalacia, rickets, tetany, and parathyroid disease. Also used in raised calcium requirement for children and adolescents at times of rapid growth, inadequate intake of calcium in the diet due to malnutrition, prevention and treatment of osteoporosis, disorders of osteogenesis and tooth formation, and during pregnancy and lactation.</p>" +
-      "<p><em>(অস্থি ও অস্থিমজ্জার বিভিন্ন জটিলতায়, দাঁতের সুগঠন এবং মহিলাদের গর্ভকালীন ও স্তন্যদানকালীন সময় নানা প্রয়োজনে ক্যালসিয়াম ও ভিটামিন ডি৩ ব্যবহার হয়।)</em></p>" +
-      "<p>Marketed and distributed by <strong>SANVEEX GLOBAL HEALTH</strong> (3/8, Pirerbag, Mirpur-2, Dhaka - 1216) and manufactured by <strong>Amulet Pharmaceuticals Ltd.</strong> under WHO-GMP compliance (Mfg. Lic. No. 418 & 287, MA No. 246-19-062, Code: L-ADLT-03(W)).</p>",
-    image: "/products/adcal-d.webp",
-    gallery: ["/products/adcal-d-label.webp", "/2.jpeg"],
+      "<p><strong>Xonad</strong> delivers Fexofenadine Hydrochloride 120 mg, a peripherally selective second-generation histamine H<sub>1</sub>-receptor antagonist engineered to relieve allergic symptoms without causing daytime drowsiness.</p>" +
+      "<p>Indicated for the relief of sneezing, rhinorrhea, itchy/watery eyes, and nasal or throat pruritus associated with seasonal allergic rhinitis, as well as uncomplicated skin manifestations of chronic idiopathic urticaria.</p>" +
+      "<p>Marketed and distributed across Bangladesh by <strong>Sanveex Global Health</strong> in partnership with <strong>Rephco Pharmaceuticals Ltd.</strong></p>",
+    image: "/products/xonad.webp",
+    gallery: [],
     features: [
-      "Optimal elemental calcium (500 mg) combined with bioavailable Vitamin D3 (200 IU)",
-      "Essential for prevention and management of osteoporosis, osteomalacia and rickets",
-      "Supports enhanced calcium requirements during pregnancy, lactation and growth spurts",
-      "Convenient morning and night dosing regimen (1 tablet twice daily)",
-      "DGDA Bangladesh Registered (MA No. 246-19-062)",
+      "Non-sedating second-generation profile preserving daytime alertness",
+      "24-hour symptom coverage with convenient once-daily 120 mg dosing",
+      "Rapid relief from sneezing, rhinorrhea, ocular itching and hives",
+      "Marketed & distributed with Rephco Pharmaceuticals Ltd.",
+      "Quality-assured supply with documented distribution traceability",
     ],
     specifications: [
-      { label: "Brand Name", value: "Adcal D (এডক্যাল ডি)" },
+      { label: "Brand Name", value: "Xonad" },
+      { label: "Generic Name", value: "Fexofenadine Hydrochloride" },
+      { label: "Strength", value: "120 mg" },
+      { label: "Therapeutic Segment", value: "Respiratory & Allergy" },
       {
-        label: "Generic Name",
-        value: "Calcium Carbonate BP & Cholecalciferol USP (Calcium & Vitamin D3)",
+        label: "Therapeutic Class",
+        value: "Second-Generation Non-Sedating H1 Antihistamine",
       },
-      {
-        label: "Strength",
-        value: "500 mg Elemental Calcium (from Calcium Carbonate 1250 mg) + 200 IU Vitamin D3",
-      },
-      { label: "Dosage Form", value: "Film Coated Tablet" },
-      { label: "Pack Size", value: "30 Tablets (৩০ ট্যাবলেট)" },
-      { label: "Therapeutic Class", value: "Calcium & Vitamin D3 Supplement / Musculoskeletal Health" },
-      { label: "Product Label Code", value: "L-ADLT-03(W)" },
-      { label: "Marketing Authorisation (MA) No.", value: "246-19-062" },
-      { label: "Manufacturing Licence No.", value: "418 & 287" },
-      {
-        label: "Manufacturer",
-        value: "Amulet Pharmaceuticals Ltd., Singdighi, Mawna, Sreepur, Gazipur, Bangladesh",
-      },
+      { label: "Dosage Form", value: "Film-coated Tablet" },
+      { label: "Manufacturing Partner", value: "Rephco Pharmaceuticals Ltd." },
       {
         label: "Marketed & Distributed By",
-        value: "SANVEEX GLOBAL HEALTH, 3/8, Pirerbag (60 feet), Mirpur-2, Dhaka - 1216",
+        value: "Sanveex Global Health, Bangladesh",
       },
     ],
     clinical: [
       {
-        label: "Composition (English & Bangla)",
+        label: "Composition",
         value:
-          "Each film-coated tablet contains: Calcium Carbonate BP 1250 mg equivalent to 500 mg Elemental Calcium, and Cholecalciferol USP (Vitamin D3) 200 IU.\n(প্রতিটি ফিল্ম কোটেড ট্যাবলেটে আছে ক্যালসিয়াম কার্বনেট বিপি ১২৫০ মি.গ্রা. যা ৫০০ মি.গ্রা. এলিমেন্টাল ক্যালসিয়াম এর সমতুল্য এবং কোলেকালসিফেরল ইউএসপি (ভিটামিন ডি৩) ২০০ আইইউ।)",
+          "Each film-coated tablet contains Fexofenadine Hydrochloride 120 mg.",
       },
       {
-        label: "Indications (Official Packaging Specification)",
+        label: "Indications",
         value:
-          "Calcium and vitamin D3 are used for the treatment of osteoporosis, osteomalacia, rickets, tetany and parathyroid disease. Also used in raised calcium requirement for children and adolescents at times of rapid growth, inadequate intake of calcium in the diet due to malnutrition, prevention and treatment of osteoporosis, disorders of osteogenesis and tooth formation, and during pregnancy and lactation.\n(অস্থি ও অস্থিমজ্জার বিভিন্ন জটিলতায়, দাঁতের সুগঠন এবং মহিলাদের গর্ভকালীন ও স্তন্যদানকালীন সময় নানা প্রয়োজনে ক্যালসিয়াম ও ভিটামিন ডি৩ ব্যবহার হয়।)",
+          "Symptomatic relief of seasonal allergic rhinitis and chronic idiopathic urticaria in adults and adolescents aged 12 years and older.",
       },
       {
-        label: "Dosage & Administration (Official Packaging Direction)",
+        label: "Dosage & Administration",
         value:
-          "1 tablet in the morning and 1 tablet at night or as recommended by the physician.\n(রেজিস্টার্ড চিকিৎসকের ব্যবস্থাপত্র অনুযায়ী সেব্য। সকাল ও রাতে ১টি করে ট্যাবলেট অথবা চিকিৎসকের পরামর্শ অনুযায়ী সেব্য।)",
+          "Adults and adolescents (12 years and older): One 120 mg tablet once daily with water, or as directed by a registered physician. Avoid concurrent administration with fruit juices or aluminium/magnesium antacids.",
       },
       {
-        label: "Contraindications",
+        label: "Contraindications & Precautions",
         value:
-          "Hypercalcaemia, hypercalciuria, severe renal impairment, nephrolithiasis (kidney stones), and hypersensitivity to calcium carbonate, cholecalciferol, or any excipients.",
+          "Contraindicated in patients with hypersensitivity to fexofenadine or any tablet excipient. Exercise clinical judgement in patients with impaired renal function.",
       },
       {
-        label: "Precautions",
+        label: "Storage & Handling",
         value:
-          "Use cautiously in patients with renal impairment or a history of renal calculi. Periodic monitoring of serum and urinary calcium is recommended during prolonged high-dose therapy. Avoid concurrent administration with tetracycline antibiotics without at least a 2-hour interval.",
-      },
-      {
-        label: "Storage & Safety",
-        value:
-          "Store below 30°C in a dry place, protected from light. Keep all medicines strictly out of the reach of children.\n(সকল ঔষধ শিশুদের নাগালের বাহিরে রাখুন। আলো থেকে দূরে, শুকনো ও ঠান্ডা স্থানে রাখুন।)",
+          "Store below 30°C in a dry place, protected from light. Keep out of the reach of children.",
       },
     ],
     links: [],
@@ -247,91 +232,282 @@ export const products: SanveexProduct[] = [
   },
 
   {
-    name: "Xofedin 120",
-    slug: "xofedin-120",
-    brandBangla: "জোফেডিন® ১২০",
-    genericName: "Fexofenadine Hydrochloride BP",
-    genericBangla: "ফেক্সোফেনাডিন হাইড্রোক্লোরাইড বিপি ১২০ মি.গ্রা.",
-    strength: "120 mg",
-    therapeuticClass: "Second-generation (Non-sedating) H1 Antihistamine",
-    dosageForm: "Film-coated Tablet",
-    dosageFormBangla: "ফিল্ম-কোটেড ট্যাবলেট",
-    packSize: "3 × 10 tablets",
-    packSizeBangla: "৩ × ১০ ট্যাবলেট",
-    category: "respiratory-allergy",
+    name: "Keor DS",
+    slug: "keor-ds",
+    genericName: "Cefixime Trihydrate",
+    strength: "400 mg",
+    therapeuticClass: "Third-Generation Oral Cephalosporin",
+    dosageForm: "Oral Solid Dosage",
+    packSize: "Prescription Pack",
+    category: "anti-infective",
     description:
-      "Fexofenadine Hydrochloride BP 120 mg film-coated tablets — a fast-acting, once-daily non-sedating H1 receptor antagonist for 24-hour symptom relief in seasonal allergic rhinitis and chronic idiopathic urticaria.",
+      "Cefixime Trihydrate 400 mg — a broad-spectrum, third-generation oral cephalosporin antibiotic for respiratory tract, urinary tract and susceptible bacterial infections.",
     content:
-      "<p><strong>Xofedin® 120 (জোফেডিন ১২০)</strong> contains fexofenadine hydrochloride 120 mg, an advanced second-generation, peripherally selective histamine H<sub>1</sub>-receptor antagonist. Fexofenadine delivers rapid, 24-hour control of allergic symptoms without penetrating the blood-brain barrier, providing effective symptom relief without causing drowsiness or psychomotor impairment.</p>" +
-      "<p>Indicated for the relief of symptoms associated with seasonal allergic rhinitis (sneezing, rhinorrhea, itchy/watery eyes, itching of the nose or throat) and the symptomatic management of uncomplicated skin manifestations of chronic idiopathic urticaria in adults and children 12 years of age and older.</p>" +
-      "<p>Marketed and distributed by <strong>SANVEEX GLOBAL HEALTH</strong> (3/8, Pirerbag (60 feet), Mirpur-2, Dhaka - 1216) and manufactured under WHO-GMP compliance by <strong>Amulet Pharmaceuticals Ltd.</strong> (Mfg. Lic. No. 418 & 287, MA No. 246-17-021).</p>",
-    image: "/products/xofedin-120.webp",
-    gallery: [
-      "/products/xofedin-120-label.webp",
-      "/4.jpeg",
-      "/3.jpeg",
-    ],
+      "<p><strong>Keor DS</strong> contains Cefixime Trihydrate 400 mg, an orally active third-generation cephalosporin with broad bactericidal activity against a wide range of Gram-positive and Gram-negative pathogens, supported by strong beta-lactamase stability.</p>" +
+      "<p>Indicated in susceptible bacterial infections including upper and lower respiratory tract infections, acute otitis media, uncomplicated urinary tract infections, and enteric fever as determined by a registered physician.</p>" +
+      "<p>Marketed and distributed across Bangladesh by <strong>Sanveex Global Health</strong> in partnership with <strong>Rephco Pharmaceuticals Ltd.</strong></p>",
+    image: "/products/keor-ds.webp",
+    gallery: [],
     features: [
-      "True non-sedating profile: preserves daytime alertness and cognitive performance",
-      "Once-daily 120 mg dosing gives full 24-hour continuous allergic protection",
-      "Rapid onset of action relieves sneezing, nasal discharge and ocular pruritus",
-      "Effective relief in chronic idiopathic urticaria (hives, wheals and pruritus)",
-      "WHO-GMP manufactured and DGDA Bangladesh certified (MA No. 246-17-021)",
+      "Broad-spectrum third-generation oral cephalosporin with high beta-lactamase stability",
+      "Convenient 400 mg double-strength dosing option for adult regimens",
+      "Reliable tissue penetration across respiratory and urinary tracts",
+      "Marketed & distributed with Rephco Pharmaceuticals Ltd.",
+      "Promoted ethically strictly in accordance with approved prescribing information",
     ],
     specifications: [
-      { label: "Brand Name", value: "Xofedin® 120 (জোফেডিন ১২০)" },
-      { label: "Generic Name", value: "Fexofenadine Hydrochloride BP" },
-      { label: "Strength", value: "120 mg" },
-      { label: "Dosage Form", value: "Film Coated Tablet (ফিল্ম-কোটেড ট্যাবলেট)" },
-      { label: "Pack Size", value: "3 × 10 Tablets (৩ × ১০ ট্যাবলেট)" },
-      { label: "Therapeutic Class", value: "Second-generation Non-sedating Antihistamine" },
-      { label: "Marketing Authorisation (MA) No.", value: "246-17-021" },
-      { label: "Manufacturing Licence No.", value: "418 & 287" },
-      {
-        label: "Manufacturer",
-        value: "Amulet Pharmaceuticals Ltd., Singdighi, Mawna, Sreepur, Gazipur, Bangladesh",
-      },
+      { label: "Brand Name", value: "Keor DS" },
+      { label: "Generic Name", value: "Cefixime Trihydrate" },
+      { label: "Strength", value: "400 mg" },
+      { label: "Therapeutic Segment", value: "Anti-infective" },
+      { label: "Therapeutic Class", value: "Third-Generation Cephalosporin" },
+      { label: "Dosage Form", value: "Oral Solid Dosage" },
+      { label: "Manufacturing Partner", value: "Rephco Pharmaceuticals Ltd." },
       {
         label: "Marketed & Distributed By",
-        value: "SANVEEX GLOBAL HEALTH, 3/8, Pirerbag (60 feet), Mirpur-2, Dhaka - 1216",
+        value: "Sanveex Global Health, Bangladesh",
       },
     ],
     clinical: [
       {
-        label: "Composition (English & Bangla)",
-        value:
-          "Each film-coated tablet contains: Fexofenadine Hydrochloride BP 120 mg.\n(প্রতিটি ফিল্ম কোটেড ট্যাবলেটে আছে ফেক্সোফেনাডিন হাইড্রোক্লোরাইড বিপি ১২০ মি.গ্রা.।)",
+        label: "Composition",
+        value: "Each unit contains Cefixime Trihydrate equivalent to Cefixime 400 mg.",
       },
       {
         label: "Indications",
         value:
-          "1. Relief of symptoms associated with seasonal allergic rhinitis in adults and adolescents aged 12 years and older (sneezing, runny nose, itchy/red/watery eyes, nasal pruritus).\n2. Symptomatic relief of uncomplicated skin manifestations of chronic idiopathic urticaria (pruritus, wheals, erythema).",
+          "Treatment of infections caused by cefixime-susceptible organisms including pharyngitis, tonsillitis, acute bronchitis, acute exacerbations of chronic bronchitis, uncomplicated urinary tract infections, and other approved bacterial indications.",
       },
       {
         label: "Dosage & Administration",
         value:
-          "Adults and children 12 years of age and older: One 120 mg tablet once daily.\n• Administer with a glass of water. Swallow whole.\n• Avoid co-administration with fruit juices (such as apple, orange, or grapefruit juice) as they significantly attenuate bioavailability.\n(শুধুমাত্র রেজিস্টার্ড চিকিৎসকের ব্যবস্থাপত্র অনুযায়ী সেব্য। নির্দেশনা ও সেবনবিধি: ভিতরের নির্দেশনামা দেখুন।)",
+          "Adults: Typically 400 mg daily as a single dose or in divided doses as prescribed by a registered physician. Complete the full prescribed course to prevent antimicrobial resistance.",
       },
       {
-        label: "Contraindications",
+        label: "Contraindications & Precautions",
         value:
-          "Known hypersensitivity to fexofenadine hydrochloride, terfenadine, or to any of the tablet excipients.",
+          "Contraindicated in patients with known allergy to cephalosporin antibiotics. Use with caution in penicillin-sensitive patients and in severe renal impairment where dose adjustment is required.",
       },
       {
-        label: "Precautions & Drug Interactions",
+        label: "Storage & Handling",
         value:
-          "Dose adjustment may be warranted in patients with significant renal impairment. Antacids containing aluminium or magnesium hydroxide should be spaced by at least 2 hours before or after fexofenadine ingestion.",
-      },
-      {
-        label: "Storage & Safety",
-        value:
-          "Store below 30°C in a dry place, protected from light. Keep all medicines strictly out of the reach of children.\n(সকল ঔষধ শিশুদের নাগালের বাহিরে রাখুন। আলো থেকে দূরে, শুকনো ও ঠান্ডা স্থানে রাখুন।)",
+          "Store in a cool, dry place below 30°C, protected from light and moisture. Keep out of the reach of children.",
       },
     ],
     links: [],
     isActive: true,
     isFeatured: true,
     order: 3,
+  },
+
+  {
+    name: "Deon D3",
+    slug: "deon-d3",
+    genericName: "Cholecalciferol",
+    strength: "200,000 IU",
+    therapeuticClass: "High-Potency Vitamin D3 Supplement",
+    dosageForm: "High-Potency Supplement",
+    packSize: "Prescription Pack",
+    category: "bone-health",
+    description:
+      "Cholecalciferol 200,000 IU — a high-potency vitamin D3 formulation designed for the correction and prevention of vitamin D deficiency and support of optimal bone mineral density.",
+    content:
+      "<p><strong>Deon D3</strong> provides Cholecalciferol (Vitamin D<sub>3</sub>) 200,000 IU, supporting rapid restoration of serum 25-hydroxyvitamin D levels in patients presenting with clinically significant vitamin D deficiency.</p>" +
+      "<p>Adequate vitamin D<sub>3</sub> is critical for intestinal calcium and phosphorus absorption, bone mineralisation, musculoskeletal strength, and endocrine balance in adults and elderly populations.</p>" +
+      "<p>Marketed and distributed across Bangladesh by <strong>Sanveex Global Health</strong> in partnership with <strong>Rephco Pharmaceuticals Ltd.</strong></p>",
+    image: "/products/deon-d3.webp",
+    gallery: [],
+    features: [
+      "High-potency Cholecalciferol 200,000 IU for targeted deficiency correction",
+      "Supports calcium homeostasis and skeletal mineralisation",
+      "Convenient intermittent physician-guided dosing improving compliance",
+      "Marketed & distributed with Rephco Pharmaceuticals Ltd.",
+      "Quality-assured formulation with batch-level traceability",
+    ],
+    specifications: [
+      { label: "Brand Name", value: "Deon D3" },
+      { label: "Generic Name", value: "Cholecalciferol (Vitamin D3)" },
+      { label: "Strength", value: "200,000 IU" },
+      { label: "Therapeutic Segment", value: "Bone Health" },
+      { label: "Therapeutic Class", value: "Vitamin D3 Supplement" },
+      { label: "Dosage Form", value: "High-Potency Supplement" },
+      { label: "Manufacturing Partner", value: "Rephco Pharmaceuticals Ltd." },
+      {
+        label: "Marketed & Distributed By",
+        value: "Sanveex Global Health, Bangladesh",
+      },
+    ],
+    clinical: [
+      {
+        label: "Composition",
+        value: "Contains Cholecalciferol (Vitamin D3) 200,000 IU.",
+      },
+      {
+        label: "Indications",
+        value:
+          "Treatment and prevention of clinically confirmed vitamin D deficiency, osteomalacia, and as adjunctive therapy in osteoporosis under physician supervision.",
+      },
+      {
+        label: "Dosage & Administration",
+        value:
+          "To be administered strictly in accordance with a registered physician's prescription and serum 25(OH)D assessment.",
+      },
+      {
+        label: "Contraindications & Precautions",
+        value:
+          "Contraindicated in hypercalcaemia, hypervitaminosis D, nephrolithiasis, or hypersensitivity to cholecalciferol. Monitor serum calcium and renal function during high-dose therapy.",
+      },
+      {
+        label: "Storage & Handling",
+        value:
+          "Store below 30°C away from direct light and moisture. Keep all medicines out of the reach of children.",
+      },
+    ],
+    links: [],
+    isActive: true,
+    isFeatured: true,
+    order: 4,
+  },
+
+  {
+    name: "Calci D Plus",
+    slug: "calci-d-plus",
+    genericName: "Calcium + Vitamin D3",
+    strength: "500 mg + 200 IU",
+    therapeuticClass: "Calcium & Vitamin D3 Supplement",
+    dosageForm: "Film-coated Tablet",
+    packSize: "Prescription Pack",
+    category: "bone-health",
+    description:
+      "Calcium 500 mg + Vitamin D3 200 IU — a synergistic bone-mineral formulation for the prevention and management of osteoporosis, osteomalacia, calcium deficiency, and increased skeletal demand.",
+    content:
+      "<p><strong>Calci D Plus</strong> combines elemental Calcium 500 mg with Cholecalciferol (Vitamin D<sub>3</sub>) 200 IU in a balanced oral formulation engineered to promote optimal intestinal calcium uptake and bone matrix mineralisation.</p>" +
+      "<p>Indicated for the prevention and treatment of osteoporosis, osteomalacia, rickets, hypocalcaemia, and heightened calcium needs during rapid adolescent growth, pregnancy, lactation, and post-menopausal bone preservation.</p>" +
+      "<p>Marketed and distributed across Bangladesh by <strong>Sanveex Global Health</strong> in partnership with <strong>Rephco Pharmaceuticals Ltd.</strong></p>",
+    image: "/products/calci-d-plus.webp",
+    gallery: [],
+    features: [
+      "Synergistic 500 mg elemental calcium with 200 IU bioavailable Vitamin D3",
+      "Supports prevention and management of osteoporosis and osteomalacia",
+      "Addresses increased mineral demands during pregnancy, lactation and ageing",
+      "Marketed & distributed with Rephco Pharmaceuticals Ltd.",
+      "Quality-assured manufacturing with documented batch release",
+    ],
+    specifications: [
+      { label: "Brand Name", value: "Calci D Plus" },
+      { label: "Generic Name", value: "Calcium + Vitamin D3" },
+      { label: "Strength", value: "500 mg + 200 IU" },
+      { label: "Therapeutic Segment", value: "Bone Health" },
+      {
+        label: "Therapeutic Class",
+        value: "Calcium & Vitamin D3 Supplement",
+      },
+      { label: "Dosage Form", value: "Film-coated Tablet" },
+      { label: "Manufacturing Partner", value: "Rephco Pharmaceuticals Ltd." },
+      {
+        label: "Marketed & Distributed By",
+        value: "Sanveex Global Health, Bangladesh",
+      },
+    ],
+    clinical: [
+      {
+        label: "Composition",
+        value:
+          "Each tablet provides 500 mg elemental Calcium combined with 200 IU Vitamin D3 (Cholecalciferol).",
+      },
+      {
+        label: "Indications",
+        value:
+          "Prevention and treatment of osteoporosis, osteomalacia, rickets, dietary calcium deficiency, and increased calcium demand during pregnancy, lactation, and rapid growth.",
+      },
+      {
+        label: "Dosage & Administration",
+        value:
+          "1 tablet once or twice daily with meals, or as directed by a registered physician.",
+      },
+      {
+        label: "Contraindications & Precautions",
+        value:
+          "Contraindicated in hypercalcaemia, hypercalciuria, severe renal impairment, and calcium nephrolithiasis. Space administration by at least 2 hours from tetracycline or fluoroquinolone antibiotics.",
+      },
+      {
+        label: "Storage & Handling",
+        value:
+          "Store below 30°C in a dry place, protected from direct light. Keep out of the reach of children.",
+      },
+    ],
+    links: [],
+    isActive: true,
+    isFeatured: true,
+    order: 5,
+  },
+
+  {
+    name: "HEMALB",
+    slug: "hemalb",
+    genericName: "Human Albumin 20%",
+    strength: "20% Solution",
+    therapeuticClass: "Plasma-Derived Biological Medicine · Critical Care",
+    dosageForm: "Intravenous Solution",
+    packSize: "Hospital & ICU Supply (In Preparation)",
+    category: "biological-critical-care",
+    description:
+      "Human Albumin 20% (HEMALB) — a plasma-derived biological medicine for selected critical-care, ICU and hospital settings, developed under the Ichor Biologics collaboration.",
+    content:
+      "<p><strong>HEMALB (Human Albumin 20%)</strong> is a plasma-derived biological medicine used in selected critical-care and hospital settings where restoration and maintenance of circulating blood volume and oncotic pressure are clinically indicated.</p>" +
+      "<p>Sanveex Global Health is advancing a strategic collaboration with <strong>Ichor Biologics</strong> to expand reliable institutional access to quality-assured Human Albumin across hospitals, ICU departments, and specialist care centres in Bangladesh.</p>" +
+      "<p><em>Collaboration status: Documentation, regulatory formalities, cold-chain standards, and institutional engagement are in preparation. Full commercial availability is subject to completion of all applicable regulatory requirements.</em></p>",
+    image: "/products/hemalb.webp",
+    gallery: [],
+    features: [
+      "Plasma-derived Human Albumin 20% for hospital and ICU critical-care settings",
+      "Strategic biological collaboration with Ichor Biologics (in preparation)",
+      "Dedicated institutional engagement with hospitals, ICUs and relevant specialists",
+      "Strict supply-chain integrity covering documentation, storage and traceability",
+      "Aligned with Bangladesh regulatory requirements and patient safety standards",
+    ],
+    specifications: [
+      { label: "Brand Name", value: "HEMALB" },
+      { label: "Generic Name", value: "Human Albumin 20%" },
+      { label: "Strength", value: "20% Solution" },
+      { label: "Therapeutic Segment", value: "Biological Products & Critical Care" },
+      { label: "Therapeutic Class", value: "Plasma-Derived Biological Medicine" },
+      { label: "Collaboration Partner", value: "Ichor Biologics" },
+      {
+        label: "Availability Status",
+        value: "Collaboration in preparation (subject to regulatory formalities)",
+      },
+      {
+        label: "Commercial & Institutional Partner",
+        value: "Sanveex Global Health, Bangladesh",
+      },
+    ],
+    clinical: [
+      {
+        label: "Product Overview",
+        value:
+          "Human Albumin 20% is a plasma-derived biological medicine intended for specialist hospital and intensive-care administration under strict medical supervision.",
+      },
+      {
+        label: "Institutional Focus",
+        value:
+          "Focused on hospital-based critical-care settings, ICU departments, hepatology, surgical, and specialist clinical pathways requiring quality-assured Human Albumin.",
+      },
+      {
+        label: "Supply-Chain Integrity",
+        value:
+          "Supported by end-to-end documentation, controlled storage, batch traceability, and institutional distribution standards.",
+      },
+      {
+        label: "Regulatory Notice",
+        value:
+          "Documentation and administrative formalities for the Ichor Biologics / HEMALB collaboration are in progress. Full-scale commercial activities remain subject to completed regulatory requirements.",
+      },
+    ],
+    links: [],
+    isActive: true,
+    isFeatured: true,
+    order: 6,
   },
 ];
 

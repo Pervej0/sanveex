@@ -1,10 +1,8 @@
 /**
  * Hero slider content.
  *
- * The default theme shipped three slides with placeholder copy ("America's
- * MEDITEX Companies"), dead anchor links (`#contact`, `#science`) and — in the
- * case of the partnership slide — an absolute Windows file path that crashed
- * `next/image`. This script restores a clean, Sanveex-specific hero.
+ * Restores clean, Sanveex-specific hero slides aligned with the
+ * Sanveex Global Health Business Portfolio.
  *
  * Idempotent: run it any time with `npm run seed:hero`.
  */
@@ -15,12 +13,12 @@ const prisma = new PrismaClient();
 
 const slides = [
   {
-    subtitle: "Manufacturing Partnership",
-    title: "Quality-assured medicines, made with a WHO-GMP partner",
+    subtitle: "Connecting People with Science",
+    title: "Quality-assured medicines for a healthier Bangladesh",
     description:
-      "Sanveex Global Health markets and distributes therapies manufactured by Amulet Pharmaceuticals Ltd. at their WHO-GMP compliant facility in Gazipur — every product DGDA-registered, batch-documented and traceable.",
+      "Sanveex Global Health markets and distributes quality-assured therapies with Rephco Pharmaceuticals Ltd. across Respiratory & Allergy, Anti-infective and Bone Health — backed by regulatory compliance and supply-chain accountability.",
     buttonText: "Explore our portfolio",
-    buttonLink: "/products/overview",
+    buttonLink: "/products",
     secondaryButtonText: "About Sanveex",
     secondaryButtonLink: "/about/overview",
     backgroundImage: "/hero1.jpeg",
@@ -28,14 +26,14 @@ const slides = [
     order: 0,
   },
   {
-    subtitle: "Respiratory & Allergy · Bone Health",
-    title: "Focused therapies for everyday clinical practice",
+    subtitle: "Biologics & Critical Care · Ichor Biologics Collaboration",
+    title: "Expanding institutional access to specialty & biological medicines",
     description:
-      "From leukotriene receptor antagonists and non-sedating antihistamines to calcium and vitamin D supplementation — a portfolio built around the conditions clinicians manage most.",
+      "Extending beyond conventional pharmaceuticals into hospital and ICU care — preparing institutional access to plasma-derived Human Albumin 20% (HEMALB) alongside our upcoming specialty pipeline.",
     buttonText: "View products",
-    buttonLink: "/products/overview",
-    secondaryButtonText: "Medical information",
-    secondaryButtonLink: "/products/medical-info",
+    buttonLink: "/products",
+    secondaryButtonText: "Partner with us",
+    secondaryButtonLink: "/contact",
     backgroundImage: "/hero2.jpeg",
     isActive: true,
     order: 1,
@@ -53,15 +51,17 @@ async function main() {
     return;
   }
 
-  // Reuse the two slides that make up the live rotation; keep any extra rows
-  // (spares, seasonal banners) untouched but out of the active rotation.
   const [primary, secondary, ...rest] = existing;
 
   await prisma.slide.update({ where: { id: primary.id }, data: slides[0] });
-  await prisma.slide.update({
-    where: { id: secondary.id },
-    data: slides[1],
-  });
+  if (secondary) {
+    await prisma.slide.update({
+      where: { id: secondary.id },
+      data: slides[1],
+    });
+  } else {
+    await prisma.slide.create({ data: slides[1] });
+  }
 
   for (const slide of rest) {
     await prisma.slide.update({

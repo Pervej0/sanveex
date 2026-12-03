@@ -141,82 +141,154 @@ type ContentPage = {
 
 const pages: ContentPage[] = [
   {
+    slug: "/about/overview",
+    title: "Company Overview",
+    description:
+      "Sanveex Global Health — Connecting People with Science. A partnership-driven pharmaceutical marketing and distribution company in Bangladesh.",
+    keywords:
+      "Sanveex Global Health, Rephco Pharmaceuticals Ltd., Ichor Biologics, pharmaceutical distribution Bangladesh",
+    content:
+      section(
+        "Who We Are",
+        `<p><strong>Sanveex Global Health</strong> (<em>Connecting People with Science</em>) is an emerging, partnership-driven pharmaceutical marketing and distribution company based in Bangladesh.</p>
+         <p>We are focused on improving access to quality-assured medicines and healthcare solutions across pharmaceutical, specialty medicine, biological and critical-care segments.</p>`,
+      ) +
+      section(
+        "What We Offer",
+        list(
+          company.offerings.map(
+            (o) => `<strong>${o.title}</strong> — ${o.description}`,
+          ),
+        ),
+      ) +
+      section(
+        "Our Five Milestones",
+        list(
+          company.milestones.map(
+            (m) => `<strong>${m.step}. ${m.title}</strong> — ${m.description}`,
+          ),
+        ),
+      ) +
+      section(
+        "Strategic Partnerships",
+        list([
+          `<strong>${company.partners.manufacturing.name}</strong> — ${company.partners.manufacturing.role} across Respiratory &amp; Allergy (Mont-R, Xonad), Anti-infective (Keor DS) and Bone Health (Deon D3, Calci D Plus).`,
+          `<strong>${company.partners.biologics.name}</strong> — ${company.partners.biologics.role} for ${company.partners.biologics.product} in hospital and ICU settings.`,
+          "<strong>International Manufacturers</strong> — building a reliable manufacturer-to-market bridge connecting reputable global suppliers with Bangladesh's healthcare sector.",
+        ]),
+      ) +
+      section(
+        "Why Partner with Sanveex",
+        list(
+          company.whyPartner.map(
+            (w) => `<strong>${w.title}</strong> — ${w.description}`,
+          ),
+        ),
+      ) +
+      section(
+        "Offices",
+        list([
+          `<strong>${company.address.corporateTitle}:</strong> ${company.address.corporateLine}`,
+          `<strong>${company.address.registeredTitle}:</strong> ${company.address.full}`,
+          `<strong>Business Development:</strong> <a href="mailto:${company.contact.businessEmail}">${company.contact.businessEmail}</a>`,
+        ]),
+      ),
+  },
+  {
     slug: "/about/leadership",
     title: "Leadership Team",
     description:
-      "Meet the management team responsible for Sanveex Global Health's commercial operations, quality systems and regulatory compliance.",
+      "Team skills, leadership experience and connection ecosystem across multinational pharma, leading local pharma and MedTech.",
     keywords: "Sanveex leadership, pharmaceutical management Bangladesh",
     content:
       section(
-        "Accountable leadership",
-        `<p>Sanveex Global Health is led by a compact management team with combined experience across pharmaceutical manufacturing, regulatory affairs, medical affairs and nationwide distribution. Each function reports directly to the board and owns a defined set of compliance obligations.</p>`,
+        "Team Skills &amp; Industry Experience",
+        `<p>Sanveex Global Health's team and leadership bring combined experience spanning multinational pharmaceutical companies, leading local pharmaceutical organizations, and MedTech. Each function is structured for disciplined execution, quality assurance and regulatory accountability.</p>`,
       ) +
       section(
-        "Our functions",
+        "Core Expertise Areas",
         list([
-          "<strong>Managing Director</strong> — overall strategy, partnerships and governance.",
-          "<strong>Director, Regulatory Affairs</strong> — product registration with the DGDA, licence maintenance and labelling compliance.",
-          "<strong>Head of Quality</strong> — batch documentation review, deviation management and recall readiness.",
-          "<strong>Medical Affairs Lead</strong> — prescriber education, medical information responses and pharmacovigilance oversight.",
-          "<strong>Head of Commercial</strong> — distributor network, institutional supply and key-account management.",
-          "<strong>Head of Supply Chain</strong> — warehousing, cold-chain integrity and nationwide logistics.",
+          "<strong>Pharmaceutical Product Management</strong> — portfolio selection, lifecycle planning and brand positioning.",
+          "<strong>Brand Strategy &amp; Development</strong> — structured clinical differentiation and long-term brand equity.",
+          "<strong>Strategic Marketing &amp; Sales</strong> — ethical commercial execution across retail and institutional channels.",
+          "<strong>Medical Promotion &amp; Professional Engagement</strong> — evidence-based engagement with physicians and specialists.",
+          "<strong>Business Development</strong> — local and international manufacturer alliances and sourcing partnerships.",
+          "<strong>Market Research &amp; Commercial Planning</strong> — market intelligence, competitive tracking and launch planning.",
+          "<strong>Distribution Management</strong> — reliable commercial availability across hospitals, ICUs, clinics and pharmacies.",
+        ]),
+      ) +
+      section(
+        "Connection Ecosystem",
+        list([
+          `<strong>Manufacturers:</strong> ${company.partners.manufacturing.name} (marketing and distribution portfolio) and ${company.partners.biologics.name} (HEMALB collaboration in preparation).`,
+          "<strong>Customers:</strong> Physicians, specialists, hospitals, ICU departments, clinics, pharmacies and healthcare institutions.",
+          "<strong>International:</strong> Strategic relationships with international pharmaceutical manufacturers.",
         ]),
       ) +
       section(
         "Governance",
-        `<p>Management reviews quality metrics, complaints and adverse event reports on a fixed monthly cycle. Serious quality defects and safety signals are escalated to the board within 24 hours and reported onwards to the ${company.regulatory.authority} in line with statutory timelines.</p>`,
+        `<p>Management reviews quality metrics, regulatory milestones, complaints and adverse event reports on a fixed cycle. Serious quality defects and safety signals are escalated immediately and reported to the ${company.regulatory.authority} in line with statutory timelines.</p>`,
       ),
   },
   {
     slug: "/about/mission-and-values",
     title: "Mission & Values",
     description:
-      "Our mission is to make quality-assured medicines reliably available — supported by five values that govern how we operate.",
-    keywords: "Sanveex mission, values, corporate governance",
+      "Patient safety remains our highest priority — guided by our founding principles: Quality-driven, Strong partnerships and Sustainable development.",
+    keywords: "Sanveex mission, founding principles, values, corporate governance",
     content:
       section(
-        "Our mission",
-        `<p>To make quality-assured, affordable medicines reliably available to clinicians and patients in Bangladesh — through ethical marketing, disciplined distribution and uncompromising documentation.</p>`,
+        "Our Guiding Pledge",
+        `<blockquote><p><strong>“${company.safetyPledge}”</strong></p></blockquote>
+         <p>${company.motto} We work to improve access to quality-assured medicines and healthcare solutions across pharmaceutical, specialty medicine, biological and critical-care segments in Bangladesh.</p>`,
       ) +
       section(
-        "Our values",
+        "Founding Principles",
+        list(
+          company.foundingPrinciples.map(
+            (p) => `<strong>${p.title}</strong> — ${p.description}`,
+          ),
+        ),
+      ) +
+      section(
+        "Quality &amp; Compliance Commitments",
         list([
           "<strong>Patient safety first.</strong> No commercial target outranks a safety obligation.",
-          "<strong>Evidence over promotion.</strong> We communicate only what is supported by approved prescribing information.",
-          "<strong>Traceability.</strong> If we cannot document it, we do not distribute it.",
-          "<strong>Partnership.</strong> We treat clinicians, pharmacists and distributors as long-term collaborators.",
-          "<strong>Continuous improvement.</strong> Every complaint and deviation becomes a corrective action.",
+          "<strong>Bangladesh regulatory responsibility.</strong> Full alignment with Directorate General of Drug Administration (DGDA) requirements.",
+          "<strong>Documentation and traceability.</strong> Complete batch records and supply-chain accountability.",
+          "<strong>Ethical, approved-information promotion.</strong> We communicate only what is supported by approved prescribing information.",
+          "<strong>Supply-chain accountability.</strong> Controlled storage, handling and distribution integrity from manufacturer to healthcare institution.",
         ]),
       ) +
       section(
         "Code of conduct",
-        `<p>Sanveex operates a written code of conduct covering interactions with healthcare professionals, gifts and hospitality, promotional material approval, and conflicts of interest. All field colleagues are trained on it annually and confirm compliance in writing.</p><p>We do not offer inducements for prescribing, and we do not promote prescription-only medicines to the general public.</p>`,
+        `<p>Sanveex operates a strict code of conduct covering interactions with healthcare professionals, promotional material approval and conflicts of interest. We do not offer inducements for prescribing, and we do not promote prescription-only medicines to the general public.</p>`,
       ),
   },
   {
     slug: "/about/speech",
     title: "Board Message",
     description:
-      "A message from the board of Sanveex Global Health on quality, ethics and long-term commitment to Bangladeshi healthcare.",
+      "A message from Sanveex Global Health on connecting people with science, enduring partnerships and patient safety.",
     keywords: "Sanveex board message",
     content:
       section(
-        "Building a company clinicians can rely on",
-        `<p>Sanveex Global Health was founded on a straightforward observation: clinicians in Bangladesh should not have to choose between affordable therapy and dependable quality. Our answer has been to build the company around documentation — registration dossiers, batch records, stability data and distribution traceability — rather than around volume alone.</p>
-         <p>We partner with Amulet Pharmaceuticals Ltd., a manufacturer operating to WHO Good Manufacturing Practice standards, and we hold ourselves to the same discipline on the commercial side. Every product we release has an approved marketing authorisation, a defined batch identity and a documented route to market.</p>`,
+        "Building Relationships. Creating Opportunities.",
+        `<p>Sanveex Global Health was established with a clear purpose: <em>Connecting People with Science</em> by improving access to quality-assured medicines across Bangladesh. Clinicians and healthcare institutions deserve dependable supply backed by transparent documentation and ethical medical engagement.</p>
+         <p>Through our marketing and distribution partnership with <strong>${company.manufacturer.name}</strong> — and our biological collaboration in preparation with <strong>${company.partners.biologics.name}</strong> for Human Albumin 20% (HEMALB) — we are building a sustainable, partnership-led model across both everyday clinical therapies and hospital critical care.</p>`,
       ) +
       section(
         "What we commit to",
         list([
-          "Transparent, evidence-based communication with healthcare professionals.",
-          "Rapid, documented handling of quality complaints and adverse event reports.",
-          "Fair, consistent terms for our distributor and institutional partners.",
-          "Continued investment in the people who make our quality system work.",
+          "Keeping patient safety as our highest priority in every operational decision.",
+          "Transparent, approved-information communication with physicians, specialists and institutions.",
+          "Disciplined regulatory coordination, documentation and supply-chain traceability.",
+          "Sustainable, long-term commercial alliances with local and international manufacturers.",
         ]),
       ) +
       section(
         "Looking ahead",
-        `<p>Our priority for the coming years is depth rather than breadth — strengthening the therapeutic areas we already serve, widening access through institutional and public-health channels, and continuing to raise the standard of our pharmacovigilance and medical information services.</p><p>We are grateful to the clinicians, pharmacists and partners who have placed their trust in us, and we intend to keep earning it.</p>`,
+        `<p>Our roadmap focuses on portfolio diversification across pharmaceutical, specialty, biological and critical-care segments, expanding institutional and hospital business, and strengthening operational excellence across marketing, regulatory and distribution teams.</p><p>We are grateful to the clinicians, institutions and manufacturing partners who place their trust in Sanveex Global Health.</p>`,
       ),
   },
   {
@@ -255,7 +327,7 @@ const pages: ContentPage[] = [
     content:
       section(
         "Quality is a system, not a certificate",
-        `<p>All Sanveex products are manufactured by ${company.manufacturer.name} (${company.manufacturer.address}) under licence number ${company.regulatory.mfgLicence}. The facilities operate to World Health Organization Good Manufacturing Practice (WHO-GMP) standards and are inspected by the ${company.regulatory.authority}.</p>`,
+        `<p>Sanveex Global Health markets and distributes our commercial pharmaceutical portfolio in partnership with <strong>${company.manufacturer.name}</strong> and is preparing plasma-derived biological supply with <strong>${company.partners.biologics.name}</strong>. Our operations align with WHO Good Manufacturing Practice (WHO-GMP) quality standards and the regulatory requirements of the ${company.regulatory.authority}.</p>`,
       ) +
       section(
         "What we verify before release",
@@ -319,22 +391,33 @@ const pages: ContentPage[] = [
     keywords: "pharmaceutical R&D, product selection Bangladesh",
     content:
       section(
-        "How we choose what to make available",
-        `<p>Sanveex is a marketing and distribution company rather than a research laboratory. Our product development work therefore focuses on identifying molecules that already have a strong evidence base but remain under-served or inconsistently available in Bangladesh.</p>`,
+        "Scientific Fields &amp; Therapeutic Segments",
+        `<p>Sanveex Global Health builds a diversified portfolio focused on unmet healthcare needs across six core therapeutic segments in Bangladesh:</p>` +
+          list(
+            company.therapeuticSegments.map(
+              (s) => `<strong>${s.name}</strong> — ${s.description}`,
+            ),
+          ),
       ) +
       section(
-        "Our selection framework",
+        "Strategy to Enter the Market — Five-Step Operating Approach",
         list([
-          "<strong>Unmet clinical need</strong> — where does local prescriber demand outstrip reliable supply?",
-          "<strong>Evidence quality</strong> — is there peer-reviewed, guideline-level support for the indication?",
-          "<strong>Manufacturing feasibility</strong> — can the product be produced to WHO-GMP standard at a sustainable cost?",
-          "<strong>Regulatory pathway</strong> — is a clear and achievable registration route available with the DGDA?",
-          "<strong>Commercial viability</strong> — can it be delivered at a price clinicians and patients can accept?",
+          "<strong>01. Understand the market</strong> — identify healthcare needs, opportunities and evolving therapeutic requirements.",
+          "<strong>02. Build partnerships</strong> — engage manufacturers, medical professionals and institutional stakeholders.",
+          "<strong>03. Develop market presence</strong> — use structured promotion and consistent professional engagement.",
+          "<strong>04. Maintain standards</strong> — manage documentation, regulatory needs, quality assurance and supply-chain accountability.",
+          "<strong>05. Long-term growth</strong> — build sustainable commercial relationships and continuous business development.",
         ]),
       ) +
       section(
-        "From decision to launch",
-        `<p>A validated molecule moves through dossier preparation, stability and bioequivalence requirements where applicable, artwork development for Bengali and English labelling, DGDA submission and approval. Only after authorisation is granted does commercial launch planning begin — including prescriber education, distributor briefing and pharmacovigilance preparation.</p>`,
+        "Work-Through Plan &amp; Upcoming Pipeline",
+        list([
+          "<strong>01. Foundation</strong> — documentation and administrative formalities for the Ichor Biologics / HEMALB (Human Albumin 20%) collaboration.",
+          "<strong>02. Preparation</strong> — preliminary marketing and initial engagement with healthcare professionals, hospitals and ICU departments.",
+          "<strong>03. Launch</strong> — full-scale HEMALB commercial activities, subject to completed regulatory formalities.",
+          "<strong>04. Expansion</strong> — introduce upcoming pipeline products <em>Synaprox Plus</em> (Naproxen + Esomeprazole 375 mg &amp; 500 mg) and <em>Imped Plus</em> following composition verification and regulatory steps.",
+          "<strong>05. Growth</strong> — diversify portfolio, build international manufacturer partnerships and expand institutional hospital business.",
+        ]),
       ),
   },
   {
@@ -566,7 +649,9 @@ async function seedNavigation() {
 }
 
 async function seedPages() {
+  const forceUpdate = process.argv.includes("--force");
   let created = 0;
+  let updated = 0;
   let skipped = 0;
 
   for (const page of pages) {
@@ -575,7 +660,22 @@ async function seedPages() {
     });
 
     if (exists) {
-      skipped += 1;
+      if (forceUpdate) {
+        await prisma.page.update({
+          where: { slug: page.slug },
+          data: {
+            title: page.title,
+            description: page.description,
+            keywords: page.keywords,
+            content: page.content,
+            isActive: true,
+          },
+        });
+        updated += 1;
+        console.log(`  ↻ page updated: ${page.slug} — ${page.title}`);
+      } else {
+        skipped += 1;
+      }
       continue;
     }
 
@@ -594,7 +694,9 @@ async function seedPages() {
     console.log(`  ✓ page: ${page.slug} — ${page.title}`);
   }
 
-  console.log(`  · pages created: ${created}, already present: ${skipped}`);
+  console.log(
+    `  · pages created: ${created}, updated: ${updated}, already present: ${skipped}`,
+  );
 }
 
 async function main() {

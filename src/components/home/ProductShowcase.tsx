@@ -23,8 +23,8 @@ export default function ProductShowcase({ products, totalCount }: Props) {
             align="left"
             icon={PackageSearch}
             eyebrow="Therapeutic Portfolio"
-            title="Quality-assured medicines, formulated for clinical efficacy"
-            description="Every Sanveex formulation is produced under strict WHO-GMP conditions by Amulet Pharmaceuticals Ltd. and authorized by the Directorate General of Drug Administration (DGDA), Bangladesh."
+            title="Quality-assured medicines across key therapeutic segments"
+            description="Marketed and distributed with Rephco Pharmaceuticals Ltd. across Respiratory & Allergy, Anti-infective and Bone Health — complemented by our Ichor Biologics collaboration for Human Albumin 20% (HEMALB)."
           />
 
           <div className="mb-12 hidden shrink-0 flex-col items-end gap-2.5 lg:flex">

@@ -124,9 +124,8 @@ function fallbackSiteContent() {
     id: "fallback",
     name: company.legalName,
     tagline: company.tagline,
-    title: `${company.legalName} — ${company.establishedNote}`,
-    description:
-      "Bangladesh-based pharmaceutical marketing and distribution company delivering quality-assured medicines nationwide.",
+    title: `${company.legalName} — ${company.tagline}`,
+    description: company.summary,
     logoUrl: "/sanveex-logo.png",
     socialLinks: {},
     phone: company.contact.phone,
@@ -185,7 +184,7 @@ export default async function ClientLayout({
         }))
       : DEFAULT_NAV;
 
-  const featuredProducts = await listFeaturedProducts(3);
+  const featuredProducts = await listFeaturedProducts(5);
 
   const navProducts = featuredProducts.map((p) => ({
     name: p.name,

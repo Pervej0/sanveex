@@ -1,33 +1,33 @@
-import { ShieldCheck, FlaskConical, Truck, FileCheck2 } from "lucide-react";
+import { ShieldCheck, FlaskConical, Truck, Handshake } from "lucide-react";
 
 const pillars = [
   {
     icon: ShieldCheck,
-    tag: "01 · COMPLIANCE",
-    title: "WHO-GMP Manufacturing",
+    tag: "01 · QUALITY-DRIVEN",
+    title: "Rephco Pharma Partnership",
     description:
-      "Formulations produced under strict WHO Good Manufacturing Practice by Amulet Pharmaceuticals Ltd.",
-  },
-  {
-    icon: FileCheck2,
-    tag: "02 · AUTHORIZATION",
-    title: "DGDA Registered",
-    description:
-      "Every single formulation holds active marketing authorization from the Directorate General of Drug Administration.",
+      "Current pharmaceutical portfolio marketed and distributed with Rephco Pharmaceuticals Ltd. under strict quality standards.",
   },
   {
     icon: FlaskConical,
-    tag: "03 · TRACEABILITY",
-    title: "Quality Assurance",
+    tag: "02 · BIOLOGICS & ICU",
+    title: "Ichor Biologics Collaboration",
     description:
-      "Batch-level clinical documentation, retention samples, and stability testing ensuring complete auditability.",
+      "Advancing institutional access to plasma-derived Human Albumin 20% (HEMALB) for critical-care and hospital settings.",
+  },
+  {
+    icon: Handshake,
+    tag: "03 · COMPLIANCE",
+    title: "Patient Safety First",
+    description:
+      "Bangladesh regulatory coordination, batch documentation, traceability and ethical promotion grounded in approved information.",
   },
   {
     icon: Truck,
     tag: "04 · DISTRIBUTION",
-    title: "Nationwide Supply",
+    title: "Hospital & Pharmacy Reach",
     description:
-      "Comprehensive cold-chain and temperature-controlled distribution covering all 64 administrative districts.",
+      "Reliable commercial channels connecting quality-assured medicines to physicians, hospitals, ICU teams and pharmacies.",
   },
 ];
 

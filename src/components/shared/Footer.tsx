@@ -16,10 +16,12 @@ import { company } from "@/lib/company";
 
 const productLinks = [
   { name: "All Products Catalogue", href: "/products" },
-  { name: "Montilet® 10 (Montelukast)", href: "/products/montilet-10" },
-  { name: "Adcal D (Calcium & Vit D3)", href: "/products/adcal-d" },
-  { name: "Xofedin® 120 (Fexofenadine)", href: "/products/xofedin-120" },
-  { name: "Medical Information", href: "/products/medical-info" },
+  { name: "Mont-R (Montelukast 10 mg)", href: "/products/mont-r" },
+  { name: "Xonad (Fexofenadine 120 mg)", href: "/products/xonad" },
+  { name: "Keor DS (Cefixime 400 mg)", href: "/products/keor-ds" },
+  { name: "Deon D3 (Cholecalciferol)", href: "/products/deon-d3" },
+  { name: "Calci D Plus (Calcium + Vit D3)", href: "/products/calci-d-plus" },
+  { name: "HEMALB (Human Albumin 20%)", href: "/products/hemalb" },
 ];
 
 const companyLinks = [
@@ -98,6 +100,9 @@ export default function Footer({ siteContent }: { siteContent: SiteContent }) {
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-navy-200">
               {siteContent.description}
             </p>
+            <p className="mt-3 text-xs font-semibold uppercase tracking-[0.14em] text-brand-teal-300">
+              {company.tagline}
+            </p>
 
             <div className="mt-6 flex items-center gap-3">
               {Object.entries(socialIconMap).map(([key, Icon]) => {
@@ -160,13 +165,25 @@ export default function Footer({ siteContent }: { siteContent: SiteContent }) {
           {/* Contact */}
           <div className="lg:col-span-4">
             <h3 className="text-sm font-bold uppercase tracking-[0.12em] text-white">
-              Registered Office
+              Offices &amp; Contact
             </h3>
-            <ul className="mt-5 space-y-4 text-sm">
+            <ul className="mt-5 space-y-3.5 text-sm">
               <li className="flex gap-3">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-teal-300" />
                 <span className="leading-relaxed text-navy-200">
-                  {siteContent.address}
+                  <strong className="block text-xs uppercase tracking-wider text-white">
+                    {company.address.corporateTitle}
+                  </strong>
+                  {company.address.corporateLine}
+                </span>
+              </li>
+              <li className="flex gap-3">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-teal-300" />
+                <span className="leading-relaxed text-navy-200">
+                  <strong className="block text-xs uppercase tracking-wider text-white">
+                    {company.address.registeredTitle}
+                  </strong>
+                  {company.address.full}
                 </span>
               </li>
               <li className="flex gap-3">
@@ -180,12 +197,20 @@ export default function Footer({ siteContent }: { siteContent: SiteContent }) {
               </li>
               <li className="flex gap-3">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-brand-teal-300" />
-                <a
-                  href={`mailto:${siteContent.email}`}
-                  className="text-navy-200 transition-colors hover:text-brand-teal-300"
-                >
-                  {siteContent.email}
-                </a>
+                <div className="flex flex-col gap-1">
+                  <a
+                    href={`mailto:${company.contact.businessEmail}`}
+                    className="text-navy-200 transition-colors hover:text-brand-teal-300"
+                  >
+                    {company.contact.businessEmail}
+                  </a>
+                  <a
+                    href={`mailto:${siteContent.email || company.contact.email}`}
+                    className="text-xs text-navy-300 transition-colors hover:text-brand-teal-300"
+                  >
+                    {siteContent.email || company.contact.email}
+                  </a>
+                </div>
               </li>
             </ul>
 

@@ -111,7 +111,10 @@ export default async function ProductDetailPage({ params }: PageProps) {
     brand: { "@type": "Brand", name: "Sanveex Global Health" },
     manufacturer: {
       "@type": "Organization",
-      name: company.manufacturer.name,
+      name:
+        product.slug === "hemalb"
+          ? company.partners.biologics.name
+          : company.manufacturer.name,
     },
     additionalProperty: product.specs.map((spec) => ({
       "@type": "PropertyValue",
@@ -158,9 +161,11 @@ export default async function ProductDetailPage({ params }: PageProps) {
                 productName={product.name}
                 genericName={product.genericName}
               />
-              <p className="mt-3 text-center text-xs text-muted-foreground">
-                Click any thumbnail to inspect high-resolution carton packaging and label artwork
-              </p>
+              {product.gallery.length > 0 && (
+                <p className="mt-3 text-center text-xs text-muted-foreground">
+                  Click any thumbnail to inspect high-resolution carton packaging and label artwork
+                </p>
+              )}
             </div>
 
             {/* Summary */}
@@ -342,12 +347,25 @@ export default async function ProductDetailPage({ params }: PageProps) {
                 <div className="mt-6 flex items-start gap-3 rounded-xl border border-border bg-white p-4">
                   <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-brand-teal-500" />
                   <p className="text-xs leading-relaxed text-muted-foreground">
-                    Manufactured by{" "}
-                    <span className="font-semibold text-navy-800">
-                      {company.manufacturer.name}
-                    </span>
-                    , {company.manufacturer.address}. Mfg. Licence No.{" "}
-                    {company.regulatory.mfgLicence}.
+                    {product.slug === "hemalb" ? (
+                      <>
+                        Biological collaboration with{" "}
+                        <span className="font-semibold text-navy-800">
+                          {company.partners.biologics.name}
+                        </span>{" "}
+                        (in preparation for hospital &amp; ICU distribution in
+                        Bangladesh).
+                      </>
+                    ) : (
+                      <>
+                        Marketed and distributed in partnership with{" "}
+                        <span className="font-semibold text-navy-800">
+                          {company.manufacturer.name}
+                        </span>{" "}
+                        in alignment with WHO-GMP quality standards and{" "}
+                        {company.regulatory.authority} requirements.
+                      </>
+                    )}
                   </p>
                 </div>
               </div>

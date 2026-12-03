@@ -11,7 +11,7 @@
  * before it reaches `<Image />`, falling back to a bundled asset.
  */
 
-const LOCAL_PATH = /^\/(?!\/)/; // "/products/adcal-d.webp", not "//cdn.example.com"
+const LOCAL_PATH = /^\/(?!\/)/; // "/products/mont-r.webp", not "//cdn.example.com"
 const REMOTE_URL = /^https?:\/\//i;
 
 export const PLACEHOLDER_IMAGE = "/sanveex-logo.png";

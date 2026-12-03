@@ -32,32 +32,32 @@ interface OurDepartmentsProps {
 
 const facilityPillars = [
   {
-    icon: Cpu,
-    tag: "01 · AUTOMATION",
-    title: "High-Speed Blister Lines",
-    description:
-      "Automated thermoforming and cold-form blister packaging lines minimizing particulate exposure and human touch.",
-  },
-  {
     icon: ShieldCheck,
-    tag: "02 · STERILITY",
-    title: "Class C/D Cleanrooms",
+    tag: "01 · SAFETY FIRST",
+    title: "Quality & Compliance",
     description:
-      "Certified HVAC terminal HEPA air filtration with continuous differential pressure and environmental monitoring.",
+      "Patient safety remains our highest priority — upheld through Bangladesh regulatory responsibility and approved-information promotion.",
   },
   {
     icon: FileCheck2,
-    tag: "03 · COMPLIANCE",
-    title: "WHO-GMP Audited",
+    tag: "02 · REGULATORY",
+    title: "Regulatory Coordination",
     description:
-      "Formulation and packaging under active DGDA licenses 418 & 287 in full adherence to international cGMP standards.",
+      "Complete product documentation, dossier readiness and adherence to Directorate General of Drug Administration (DGDA) requirements.",
   },
   {
     icon: Boxes,
-    tag: "04 · TRACEABILITY",
-    title: "Serialized Batch Tracking",
+    tag: "03 · TRACEABILITY",
+    title: "Supply-Chain Integrity",
     description:
-      "2D matrix barcoding and batch retention systems ensuring end-to-end chain of custody from factory to pharmacy.",
+      "Controlled storage, documentation, batch traceability and accountable distribution across hospitals, ICUs and pharmacies.",
+  },
+  {
+    icon: Cpu,
+    tag: "04 · PARTNERSHIPS",
+    title: "Manufacturer-to-Market Bridge",
+    description:
+      "Connecting Rephco Pharmaceuticals Ltd., Ichor Biologics and reputable international partners with Bangladesh's healthcare sector.",
   },
 ];
 
@@ -170,9 +170,9 @@ export default function OurDepartments({
       <div className="container-x">
         <SectionHeader
           align="center"
-          eyebrow="Facility &amp; Operational Spotlight"
-          title="World-Class Pharmaceutical Manufacturing"
-          description="Amulet Pharmaceuticals Ltd.'s WHO-GMP facility in Gazipur operates certified cleanroom suites and high-speed packaging lines ensuring total batch integrity."
+          eyebrow="Partnerships &amp; Quality Standards"
+          title="Sustainable, Efficient &amp; Quality-Driven Operations"
+          description="Our partnership-led model with Rephco Pharmaceuticals Ltd. and Ichor Biologics combines disciplined regulatory coordination, quality assurance and accountable distribution across Bangladesh."
         />
 
         {/* ================= Cinematic Video Showcase ================= */}
@@ -218,10 +218,10 @@ export default function OurDepartments({
             <div className="absolute left-5 top-5 sm:left-8 sm:top-8 z-20 flex flex-wrap items-center gap-2">
               <span className="inline-flex items-center gap-2 rounded-full border border-brand-teal-400/40 bg-navy-950/75 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-brand-teal-300 backdrop-blur-md">
                 <span className="h-2 w-2 rounded-full bg-brand-teal-400 animate-pulse" />
-                Live Cleanroom Facility
+                WHO-GMP &amp; Quality Compliance
               </span>
               <span className="hidden sm:inline-flex items-center rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-semibold text-white backdrop-blur-md">
-                Amulet Pharmaceuticals Ltd. · Gazipur
+                Rephco Pharmaceuticals Ltd. · Ichor Biologics
               </span>
             </div>
 
