@@ -41,6 +41,7 @@ jobs:
 
             npm install --production=false
             npx prisma generate
+            npm run seed:auto
             npm run build
 
             if pm2 describe sanveex-client > /dev/null; then

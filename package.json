@@ -14,6 +14,7 @@
     "seed:site": "tsx prisma/seed-site.ts",
     "seed:hero": "tsx prisma/seed-hero.ts",
     "seed:articles": "tsx prisma/seed-articles.ts",
+    "seed:auto": "tsx prisma/seed-auto.ts",
     "seed:all": "tsx prisma/seed-products.ts && tsx prisma/seed-site.ts && tsx prisma/seed-hero.ts && tsx prisma/seed-articles.ts"
   },
   "prisma": {
