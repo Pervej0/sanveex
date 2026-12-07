@@ -1,6 +1,7 @@
 import prisma from "@/lib/prisma";
 import { company } from "@/lib/company";
 import { categories, products } from "@/lib/product-data";
+import { NEWSROOM_POSTS } from "@/lib/newsroom-posts";
 
 const LEGACY_PRODUCT_SLUGS = ["montilet-10", "adcal-d", "xofedin-120"];
 const LEGACY_CATEGORY_SLUGS = ["bone-nutritional-health"];
@@ -488,7 +489,19 @@ async function needsMigration(): Promise<boolean> {
   return false;
 }
 
+/** Creates newsroom posts whose slug is missing; never overwrites dashboard edits. */
+async function ensureNewsroomPosts() {
+  for (const post of NEWSROOM_POSTS) {
+    const existing = await prisma.article.findUnique({ where: { slug: post.slug } });
+    if (existing) continue;
+    await prisma.article.create({ data: post });
+    console.log(`[auto-seed] Published newsroom post: ${post.title}`);
+  }
+}
+
 async function performAutoSeed() {
+  await ensureNewsroomPosts();
+
   if (!(await needsMigration())) {
     console.log("[auto-seed] Rephco portfolio already synced — skipping.");
     return;

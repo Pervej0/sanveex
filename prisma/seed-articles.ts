@@ -1,6 +1,8 @@
 import prisma from "../src/lib/prisma";
+import { NEWSROOM_POSTS } from "../src/lib/newsroom-posts";
 
 export const relevantArticles = [
+  ...NEWSROOM_POSTS,
   {
     slug: "rephco-pharmaceuticals-commercial-partnership",
     title:
